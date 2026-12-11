@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<!DOCTYPE html><html lang="es"><head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Whey Bitcoin · El termómetro de Bitcoin</title>
 <meta name="description" content="Bitcoin con proteína: datos on-chain, cero hype. El termómetro de valoración de Bitcoin, en vivo.">
@@ -14,7 +14,6 @@ body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--tx);min-height:
 radial-gradient(1100px 600px at 90% -10%,rgba(247,147,26,.15),transparent 60%),radial-gradient(900px 500px at -10% 25%,rgba(79,179,255,.08),transparent 60%),var(--bg)}
 .wrap{max-width:1240px;margin:auto;padding:24px 24px 40px}
 .brandfont{font-family:Montserrat,Inter,sans-serif;font-style:italic;font-weight:900;letter-spacing:-.4px}
-/* header */
 header{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:12px 18px;border:1px solid var(--line);border-radius:20px;background:rgba(22,30,54,.6);backdrop-filter:blur(14px)}
 .brand{display:flex;gap:14px;align-items:center}
 .wlogo{width:60px;height:60px;object-fit:contain;filter:drop-shadow(0 6px 16px rgba(247,147,26,.35))}
@@ -28,37 +27,46 @@ header{display:flex;justify-content:space-between;align-items:center;gap:16px;fl
 .cta:hover{filter:brightness(1.08)}
 .live{display:inline-flex;gap:6px;align-items:center;font-size:12px;color:var(--mut);margin-top:5px}
 .live i{width:7px;height:7px;border-radius:50%;background:var(--up)}.live.ok i{background:var(--dv);box-shadow:0 0 8px var(--dv)}.live.ko i{background:var(--n)}
+/* tabs */
+.tabs{position:sticky;top:8px;z-index:20;display:flex;gap:6px;overflow-x:auto;margin-top:14px;padding:6px;border:1px solid var(--line);border-radius:16px;background:rgba(11,16,32,.88);backdrop-filter:blur(14px);scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{font:inherit;font-size:13px;font-weight:600;padding:9px 14px;border-radius:11px;border:0;background:transparent;color:var(--mut);cursor:pointer;white-space:nowrap}
+.tab:hover{color:var(--tx)}.tab[aria-selected=true]{background:rgba(247,147,26,.16);color:#ffd29a}
+.tab:focus-visible,.btn:focus-visible,.rg:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.pane{display:none}.pane.on{display:block}
+.intro{font-size:14px;color:#b6c0d8;line-height:1.6;margin:18px 0 0;max-width:920px}.intro b{color:var(--tx)}
+.sub{margin:26px 0 12px;font-size:13px;text-transform:uppercase;letter-spacing:1.2px;color:var(--mut)}
 /* cards */
 .card{background:var(--card);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:20px;padding:20px 22px;box-shadow:0 12px 32px rgba(0,0,0,.25)}
 .lbl{font-size:12px;color:var(--mut);font-weight:600;text-transform:uppercase;letter-spacing:1px}
-.sec{display:flex;align-items:center;gap:10px;margin:34px 0 14px;font-size:20px}
-.sec .num{font-family:Inter;font-style:normal;font-size:11px;font-weight:800;color:#1a1000;background:var(--acc);border-radius:7px;padding:3px 7px}
-.sec:after{content:"";flex:1;height:1px;background:var(--line)}
+.sec{display:flex;align-items:center;gap:10px;margin:34px 0 14px;font-size:20px;flex-wrap:wrap}
+.sec:after{content:"";flex:1;height:1px;background:var(--line);min-width:30px}
 .sec small{font-family:Inter;font-style:normal;font-weight:500;font-size:13px;color:var(--mut)}
-/* hero */
 .hero{display:grid;grid-template-columns:1fr 1.25fr;gap:16px;margin-top:16px}
 .price{font-size:50px;font-weight:800;letter-spacing:-1.5px;line-height:1;margin-top:10px}
 .chg{font-weight:600;font-size:13.5px;margin-top:10px;color:var(--mut);line-height:1.5}
 .minis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
 .mini{background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
 .mini small{display:block;color:var(--mut);font-size:11px}.mini b{font-size:16px;display:block;margin-top:3px}
-.thermo{position:relative;overflow:hidden}
 .thermo .top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
 .thermo h2{margin:0;font-size:21px}
 .score{text-align:right}.score b{font-size:46px;font-weight:800;line-height:1;letter-spacing:-1px}.score small{color:var(--mut);font-size:14px}
 .zone{font-size:24px;margin-top:6px}
-.bar{position:relative;height:16px;border-radius:999px;margin:24px 0 8px;background:linear-gradient(90deg,var(--dv),var(--v) 25%,var(--n) 50%,var(--c) 75%,var(--b))}
+.bar{position:relative;height:16px;border-radius:999px;margin:22px 0 8px;background:linear-gradient(90deg,var(--dv),var(--v) 25%,var(--n) 50%,var(--c) 75%,var(--b))}
 .pin{position:absolute;top:50%;width:26px;height:26px;border-radius:50%;background:#fff;border:5px solid #0b1020;transform:translate(-50%,-50%);box-shadow:0 0 0 3px rgba(255,255,255,.25),0 4px 14px rgba(0,0,0,.5);transition:left .8s}
 .bar-l{display:grid;grid-template-columns:repeat(5,1fr);font-size:11px;color:var(--mut);text-align:center}
+.pils{display:grid;gap:7px;margin-top:16px}
+.pil{display:grid;grid-template-columns:150px 1fr 34px;gap:10px;align-items:center;font-size:12.5px;color:#cfd6e8}
+.pil small{display:block;color:var(--mut);font-size:10.5px}
+.pbar{height:8px;border-radius:99px;background:rgba(255,255,255,.07);overflow:hidden}.pbar i{display:block;height:100%;border-radius:99px}
+.pil b{text-align:right;font-size:13px}
 .tnote{font-size:12.5px;color:#b6c0d8;margin-top:14px;line-height:1.5}
 .alert{margin-top:16px;padding:12px 16px;border-radius:14px;border:1px solid rgba(255,79,110,.35);background:rgba(255,79,110,.08);font-size:13px;line-height:1.5;color:#ffd0d8}
-/* lectura */
 .read{display:grid;grid-template-columns:1.4fr 1fr;gap:22px;margin-top:16px;align-items:start}
 .read p{margin:8px 0 0;font-size:15px;line-height:1.6;color:#dfe5f3}
 .read ul{margin:10px 0 0;padding:0;list-style:none}.read li{font-size:14px;color:#dfe5f3;padding:6px 0 6px 20px;position:relative;line-height:1.45}
 .read li:before{content:"";position:absolute;left:2px;top:13px;width:8px;height:8px;border-radius:50%;background:var(--acc)}
 .rh{display:flex;align-items:center;gap:10px;font-size:18px}.rdate{font-family:Inter;font-style:normal;font-size:12px;color:var(--mut);font-weight:500}
-/* metric cards */
 .key{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
 .m{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px;position:relative;overflow:hidden}
@@ -66,303 +74,549 @@ header{display:flex;justify-content:space-between;align-items:center;gap:16px;fl
 .mh{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
 .mt{font-size:14.5px;font-weight:700}.mc{font-size:10.5px;color:var(--mut);text-transform:uppercase;letter-spacing:.8px;margin-top:3px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
 .src{font-size:9.5px;font-weight:700;padding:2px 6px;border-radius:5px}
-.src.live{background:rgba(16,211,154,.15);color:var(--dv)}.src.weekly{background:rgba(247,147,26,.15);color:#ffc27a}.src.static{background:rgba(255,255,255,.07);color:var(--mut)}.src.cache{background:rgba(245,196,81,.15);color:var(--n)}
-.tag{font-size:10.5px;font-weight:800;letter-spacing:.4px;padding:4px 9px;border-radius:999px;color:#06101a;background:var(--z);white-space:nowrap}
+.src.live{background:rgba(16,211,154,.15);color:var(--dv)}.src.weekly{background:rgba(247,147,26,.15);color:#ffc27a}.src.static{background:rgba(255,255,255,.07);color:var(--mut)}.src.cache{background:rgba(245,196,81,.15);color:var(--n)}.src.fixed{background:rgba(79,179,255,.13);color:#9fd3ff}.src.pilb{background:rgba(255,255,255,.1);color:#fff}
+.mh>div:first-child{min-width:0}.tag{flex-shrink:0;font-size:10.5px;font-weight:800;letter-spacing:.4px;padding:4px 9px;border-radius:999px;color:#06101a;background:var(--z);white-space:nowrap}
 .mv{font-size:28px;font-weight:800;margin:12px 0 2px;letter-spacing:-.5px}.mv small{font-size:12px;color:var(--mut);font-weight:500;margin-left:6px}
-.key .mv{font-size:34px}
+.key .mv{font-size:34px}.flows .mv,.net .mv{font-size:22px}
 .track{display:grid;grid-template-columns:repeat(5,1fr);gap:3px;margin:14px 0 4px;position:relative}
 .track div{height:7px;border-radius:3px;opacity:.25}.track div.on{opacity:1}
 .dot{position:absolute;top:-4px;width:15px;height:15px;border-radius:50%;background:#fff;border:3px solid var(--z);transform:translateX(-50%)}
 .ticks{display:grid;grid-template-columns:repeat(5,1fr);font-size:9.5px;color:var(--mut);text-align:center}
-.md{font-size:12.5px;color:#b6c0d8;line-height:1.5;margin-top:10px}
-.md b{color:var(--tx);font-weight:600}
-/* chart */
-.chartwrap{position:relative}canvas{width:100%;height:420px;display:block}
-.tip{position:absolute;pointer-events:none;background:#0e1427;border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:8px 11px;font-size:12px;opacity:0;transition:opacity .12s;white-space:nowrap}
-.legend{display:flex;flex-wrap:wrap;gap:14px;margin-top:12px;font-size:12px;color:var(--mut)}
+.pctl{font-size:11px;color:var(--mut);margin-top:8px}.pctl b{color:var(--tx)}
+.md{font-size:12.5px;color:#b6c0d8;line-height:1.5;margin-top:10px}.md b{color:var(--tx);font-weight:600}
+.spark{width:100%;height:36px;margin-top:10px;display:block}
+.empty{font-size:13px;color:var(--mut);padding:18px;border:1px dashed var(--line);border-radius:14px}
+.chartwrap{position:relative}canvas{width:100%;height:420px;display:block}canvas.tall{height:460px}
+.tip{position:absolute;pointer-events:none;background:#0e1427;border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:8px 11px;font-size:12px;opacity:0;transition:opacity .12s;white-space:nowrap;z-index:2}
+.legend{display:flex;flex-wrap:wrap;gap:14px;margin-top:12px;font-size:12px;color:var(--mut);align-items:center}
 .legend span{display:flex;align-items:center;gap:7px}.legend i{width:18px;height:0;border-top:2px dashed}
-/* triggers */
+.legend .grad{width:90px;height:8px;border-radius:9px;background:linear-gradient(90deg,var(--dv),var(--v),var(--n),var(--c),var(--b))}
+.rgs{display:flex;gap:6px;margin-left:auto}
+.rg{font:inherit;font-size:12px;font-weight:600;padding:6px 11px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--mut);cursor:pointer}
+.rg[aria-pressed=true]{border-color:rgba(247,147,26,.5);color:#ffd29a;background:rgba(247,147,26,.1)}
 .trig{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
 .t{border-radius:16px;padding:14px;border:1px solid var(--line);background:var(--card)}
 .t small{font-size:12px;color:var(--mut);line-height:1.4;display:block;min-height:34px}.t b{display:block;font-size:21px;margin-top:6px}
 .t .st{font-size:11.5px;margin-top:6px;font-weight:700}
-/* full */
-details.full{margin-top:34px;border:1px solid var(--line);border-radius:20px;background:rgba(22,30,54,.45)}
-details.full>summary{cursor:pointer;list-style:none;padding:18px 22px;display:flex;align-items:center;justify-content:space-between;gap:12px}
-details.full>summary::-webkit-details-marker{display:none}
-details.full>summary .st1{font-size:20px}details.full>summary .st2{font-size:13px;color:var(--mut);margin-top:4px}
-details.full>summary .tog{font-size:13px;font-weight:700;color:#ffd29a;border:1px solid rgba(247,147,26,.45);border-radius:999px;padding:8px 14px;white-space:nowrap}
-details.full[open]>summary .tog:after{content:" ▲"}details.full:not([open])>summary .tog:after{content:" ▼"}
-.fullin{padding:0 22px 22px}.fullin h4{margin:22px 0 12px;font-size:13px;text-transform:uppercase;letter-spacing:1.2px;color:var(--mut)}
-.flows .mv{font-size:19px}
-/* footer */
-.wfoot{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;margin-top:34px;padding:18px 0;border-top:1px solid var(--line)}
+/* lab */
+.labtop{display:grid;grid-template-columns:1fr 1.3fr;gap:16px;margin-top:16px}
+.steps{margin:10px 0 0;padding-left:20px;font-size:13.5px;line-height:1.55;color:#dfe5f3}.steps li{margin-bottom:6px}.steps b{color:#fff}
+.cmp{display:flex;gap:26px;margin-top:12px;flex-wrap:wrap}.cmp div{font-size:12px;color:var(--mut)}.cmp b{display:block;font-size:38px;font-weight:800;color:var(--tx);letter-spacing:-1px}
+.tblw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-top:12px}
+th{text-align:left;font-size:11px;text-transform:uppercase;letter-spacing:.8px;color:var(--mut);font-weight:700;padding:8px 10px;border-bottom:1px solid var(--line)}
+td{padding:9px 10px;border-bottom:1px solid rgba(255,255,255,.05);white-space:nowrap}
+td.n{text-align:right;font-variant-numeric:tabular-nums}th.n{text-align:right}
+.pill{display:inline-block;min-width:34px;text-align:center;font-weight:800;padding:3px 8px;border-radius:999px;color:#06101a}
+.bt2{display:grid;grid-template-columns:1fr 1fr;gap:16px}.bt2 h3{margin:0;font-size:16px}
+.sum{font-size:14.5px;line-height:1.65;color:#dfe5f3}.sum p{margin:0 0 8px}.sum b{color:#fff}
+.caveat{margin-top:16px;font-size:13px;line-height:1.6;color:#b6c0d8}.caveat ul{margin:8px 0 0;padding-left:18px}
+/* subscribe */
+.subbox{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center;margin-top:34px}
+.subbox h3{margin:0 0 6px;font-size:22px}.subbox p{margin:0;color:#b6c0d8;font-size:14px;line-height:1.55}
+.subbox iframe{width:100%;height:170px;border:0;border-radius:14px;background:#fff}
+.wfoot{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;margin-top:28px;padding:18px 0;border-top:1px solid var(--line)}
 .wfoot .fb{display:flex;align-items:center;gap:10px}.wfoot img{width:36px;height:36px}.wfoot .wname{font-size:19px}
 .disc{font-size:12px;color:var(--mut)}
 .status{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
 .chip{font-size:11px;padding:4px 9px;border-radius:999px;border:1px solid var(--line);color:var(--mut);display:flex;gap:6px;align-items:center}
 .chip i{width:6px;height:6px;border-radius:50%;background:#555}.chip.ok i{background:var(--dv)}.chip.cache i{background:var(--n)}.chip.ko i{background:var(--b)}.chip.load i{background:var(--up)}
 .foot{font-size:11.5px;color:var(--mut);line-height:1.6;margin-top:12px}
-@media(max-width:1050px){.key{grid-template-columns:repeat(2,1fr)}.trig{grid-template-columns:repeat(2,1fr)}.hero,.read{grid-template-columns:1fr}}
+@media(max-width:1050px){.key{grid-template-columns:repeat(2,1fr)}.trig{grid-template-columns:repeat(2,1fr)}.hero,.read,.labtop,.bt2,.subbox{grid-template-columns:1fr}}
 @media(max-width:640px){.wrap{padding:14px 12px 30px}.tagl,.btn{display:none}.wname{font-size:23px}.wlogo{width:48px;height:48px}.cta{padding:9px 13px;font-size:12px}
-.price{font-size:40px}.score b{font-size:38px}.key{grid-template-columns:1fr}.minis{grid-template-columns:1fr 1fr 1fr}.mini b{font-size:14px}canvas{height:320px}.trig{grid-template-columns:1fr 1fr}.card{padding:16px}}
+.price{font-size:40px}.score b{font-size:38px}.key{grid-template-columns:1fr}.minis{grid-template-columns:1fr 1fr 1fr}.mini b{font-size:14px}canvas{height:320px}canvas.tall{height:380px}.trig{grid-template-columns:1fr 1fr}.card{padding:16px}.pil{grid-template-columns:110px 1fr 30px}.rgs{margin-left:0}}
 </style></head><body><div class="wrap">
-
 <header>
  <div class="brand"><img class="wlogo" src="logo.png" alt="Whey Bitcoin">
-  <div><div class="wname brandfont">Whey <span>Bitcoin</span></div><div class="live" id="live"><i></i><span id="upd">Cargando datos…</span></div></div>
-  <div class="tagl">Bitcoin con proteína:<br><u>datos, no hype.</u></div></div>
- <div class="nav"><button class="btn" onclick="loadAll()">⟳ Actualizar</button><a class="cta" href="https://wheybitcoin.substack.com" target="_blank" rel="noopener">Suscríbete gratis ↗</a></div>
+ <div><div class="wname brandfont">Whey <span>Bitcoin</span></div><div class="live" id="live"><i></i><span id="upd">Cargando datos…</span></div></div>
+ <div class="tagl">Bitcoin con proteína:<br><u>datos, no hype.</u></div></div>
+ <div class="nav"><button class="btn" type="button" id="refresh">⟳ Actualizar</button><a class="cta" href="https://wheybitcoin.substack.com/subscribe" target="_blank" rel="noopener">Suscríbete gratis ↗</a></div>
 </header>
+<nav class="tabs" role="tablist" aria-label="Secciones">
+ <button class="tab" role="tab" type="button" data-t="res" aria-selected="true">🌡️ Resumen</button>
+ <button class="tab" role="tab" type="button" data-t="onc" aria-selected="false">⛓️ On-chain y ciclo</button>
+ <button class="tab" role="tab" type="button" data-t="flu" aria-selected="false">💵 Flujos y derivados</button>
+ <button class="tab" role="tab" type="button" data-t="sen" aria-selected="false">🧠 Sentimiento</button>
+ <button class="tab" role="tab" type="button" data-t="net" aria-selected="false">🛡️ Salud de la red</button>
+ <button class="tab" role="tab" type="button" data-t="lab" aria-selected="false">🔬 Método y backtest</button>
+</nav>
 
-<!-- NIVEL 1 · 5 segundos -->
+<section class="pane on" id="p-res" role="tabpanel">
 <div class="hero">
  <div class="card">
-  <div class="lbl">Precio de Bitcoin · BTC/USD</div>
-  <div class="price" id="price">—</div>
-  <div class="chg" id="chg"></div>
-  <div class="minis">
-   <div class="mini"><small>Coste medio de la red</small><b id="k_rp">—</b></div>
-   <div class="mini"><small>Media 200 semanas</small><b id="k_w">—</b></div>
-   <div class="mini"><small>Máximo histórico</small><b id="k_ath">—</b></div>
-  </div>
+ <div class="lbl">Precio de Bitcoin · BTC/USD</div>
+ <div class="price" id="price">—</div>
+ <div class="chg" id="chg"></div>
+ <div class="minis">
+ <div class="mini"><small>Coste medio de la red</small><b id="k_rp">—</b></div>
+ <div class="mini"><small>Media 200 semanas</small><b id="k_w">—</b></div>
+ <div class="mini"><small>Máximo histórico</small><b id="k_ath">—</b></div>
+ </div>
  </div>
  <div class="card thermo">
-  <div class="top"><div><h2 class="brandfont">🌡️ Termómetro Whey Bitcoin</h2><div class="zone brandfont" id="zone">—</div></div>
-   <div class="score"><b id="score">—</b><small> / 100</small></div></div>
-  <div class="bar"><span class="pin" id="pin" style="left:50%"></span></div>
-  <div class="bar-l"><span>Muy barato</span><span>Barato</span><span>Neutral</span><span>Caro</span><span>Burbuja</span></div>
-  <div class="tnote" id="tnote"></div>
+ <div class="top"><div><h2 class="brandfont">🌡️ Termómetro Whey Bitcoin</h2><div class="zone brandfont" id="zone">—</div></div>
+ <div class="score"><b id="score">—</b><small> / 100</small></div></div>
+ <div class="bar"><span class="pin" id="pin" style="left:50%"></span></div>
+ <div class="bar-l"><span>Muy barato</span><span>Barato</span><span>Neutral</span><span>Caro</span><span>Burbuja</span></div>
+ <div class="pils" id="pils"></div>
+ <div class="tnote" id="tnote"></div>
  </div>
 </div>
 <div class="alert" id="alert"></div>
-
-<!-- NIVEL 1b · la lectura (se edita cada lunes) -->
 <div class="card read">
  <div><div class="rh brandfont">💪 La lectura de la semana <span class="rdate" id="rdate"></span></div><p id="rtext"></p></div>
  <div><div class="rh brandfont" style="color:var(--acc)">🎯 Qué vigilar</div><ul id="rwatch"></ul></div>
 </div>
-
-<!-- NIVEL 2 · 1 minuto -->
-<div class="sec brandfont"><span class="num">4</span>Las métricas clave <small>· las que verás cada lunes en la newsletter</small></div>
+<div class="sec brandfont">Las métricas clave <small>· las que verás cada lunes en la newsletter</small></div>
 <div class="key" id="key"></div>
-
-<div class="sec brandfont">Precio histórico <small>· escala logarítmica</small></div>
-<div class="card"><div class="chartwrap"><canvas id="ch"></canvas><div class="tip" id="tip"></div></div><div class="legend" id="leg"></div></div>
-
+<div class="sec brandfont">Precio histórico <small>· escala logarítmica, coloreado por el termómetro</small></div>
+<div class="card"><div class="chartwrap"><canvas id="ch"></canvas><div class="tip" id="tip"></div></div>
+ <div class="legend" id="leg"></div></div>
 <div class="sec brandfont">Qué confirmaría (o invalidaría) el giro</div>
 <div class="trig" id="trig"></div>
+</section>
 
-<!-- NIVEL 3 · para los que quieren todo -->
-<details class="full" id="full">
- <summary><div><div class="st1 brandfont">🏋️ El entrenamiento completo</div><div class="st2" id="fullsub">Todas las métricas de valoración, minería, flujos y macro.</div></div><span class="tog">Ver todo</span></summary>
- <div class="fullin">
-  <h4>Valoración · ¿caro o barato?</h4><div class="grid" id="val"></div>
-  <h4>Flujos, posicionamiento y macro · ¿quién empuja?</h4><div class="grid flows" id="flo"></div>
- </div>
-</details>
+<section class="pane" id="p-onc" role="tabpanel">
+<p class="intro"><b>¿Caro o barato según lo que pagaron los holders?</b> Las métricas on-chain comparan el precio con el coste de las monedas en la blockchain. Las de ciclo comparan el precio con sus medias largas. Las marcadas como <b>🌡️ PILAR</b> entran en el termómetro.</p>
+<h4 class="sub">Valoración on-chain</h4><div class="grid" id="g-onc"></div>
+<h4 class="sub">Ciclo de precio y minería</h4><div class="grid" id="g-cyc"></div>
+<h4 class="sub">Coste de los holders · actualización semanal</h4><div class="grid" id="g-hold"></div>
+</section>
 
+<section class="pane" id="p-flu" role="tabpanel">
+<p class="intro"><b>¿Quién está poniendo (o sacando) el dinero?</b> Flujos institucionales, liquidez en stablecoins y posicionamiento en derivados. Son señales de corto y medio plazo: explican el movimiento de las próximas semanas, no si Bitcoin está caro en el ciclo. Por eso <b>no entran en el termómetro</b>.</p>
+<h4 class="sub">Dinero institucional y liquidez</h4><div class="grid flows" id="g-cash"></div>
+<h4 class="sub">Derivados · futuros y opciones</h4><div class="grid flows" id="g-der"></div>
+<h4 class="sub">Macro</h4><div class="grid flows" id="g-mac"></div>
+</section>
+
+<section class="pane" id="p-sen" role="tabpanel">
+<p class="intro"><b>¿Cómo se comporta el mercado?</b> El miedo y la euforia mueven el precio a corto plazo. Estas señales se leen <b>a la contra</b>: el miedo extremo y el exceso de cortos suelen aparecer cerca de los suelos, y la euforia y el exceso de largos, cerca de los techos.</p>
+<div class="grid flows" id="g-sen"></div>
+</section>
+
+<section class="pane" id="p-net" role="tabpanel">
+<p class="intro"><b>¿Está sana la red?</b> Seguridad (hashrate), funcionamiento (bloques, dificultad, comisiones), descentralización de la minería y adopción de Lightning. No dicen si el precio está caro o barato. Dicen si la red funciona y si los mineros están en estrés.</p>
+<div class="grid net" id="g-net"></div>
+</section>
+
+<section class="pane" id="p-lab" role="tabpanel">
+<p class="intro"><b>¿Funciona de verdad el termómetro?</b> Aquí se recalcula el termómetro <b>para cada día desde 2012</b> usando solo los datos disponibles en esa fecha. Después se compara con los techos y suelos reales y con la rentabilidad posterior. Los cálculos se hacen en tu navegador con datos de Coin Metrics y alternative.me.</p>
+<div class="labtop">
+ <div class="card"><div class="lbl">Termómetro hoy · método nuevo frente al anterior</div><div id="lab-now"></div></div>
+ <div class="card"><div class="lbl">Cómo se calcula ahora</div>
+ <ol class="steps">
+ <li><b>4 pilares independientes con el mismo peso:</b> valoración on-chain (MVRV), ciclo de precio (precio/media 200 semanas y Mayer Multiple), minería (Puell Multiple) y sentimiento (Fear &amp; Greed, media de 7 días).</li>
+ <li><b>Cada métrica se convierte en percentil frente a sus últimos 4 años</b> (un ciclo de halving). Así se adapta a que cada ciclo hace techos más bajos, en lugar de usar umbrales fijos de 2013 o 2017.</li>
+ <li><b>Se promedian pilares, no métricas.</b> NUPL y Z-Score son variantes del MVRV: antes contaban tres veces, ahora cuentan una.</li>
+ <li><b>Fuera del cálculo:</b> caída desde máximos (siempre marca «burbuja» al hacer un máximo, aunque sea al inicio de un ciclo), derivados y flujos (corto plazo) y datos semanales manuales.</li>
+ </ol></div>
+</div>
+<div class="sec brandfont">El termómetro en la historia <small>· arriba el precio, abajo el método nuevo (color) y el anterior (gris)</small></div>
+<div class="card"><div class="chartwrap"><canvas id="ch2" class="tall"></canvas><div class="tip" id="tip2"></div></div></div>
+<div class="sec brandfont">¿Acertó en techos y suelos?</div>
+<div class="card"><div class="sum" id="lab-sum"></div><div class="tblw"><table id="lab-ev"></table></div></div>
+<div class="sec brandfont">¿Qué pasó después? <small>· rentabilidad de BTC según la zona del termómetro</small></div>
+<div class="bt2"><div class="card"><h3 class="brandfont">Método nuevo</h3><div class="tblw"><table id="bt-v2"></table></div></div><div class="card"><h3 class="brandfont">Método anterior</h3><div class="tblw"><table id="bt-v1"></table></div></div></div>
+<div class="card caveat"><b>Límites del backtest:</b><ul>
+<li>Solo hay 3 o 4 ciclos completos. Miles de días no son miles de pruebas independientes, porque las ventanas de un año se solapan. Léelo como evidencia descriptiva, no como prueba estadística.</li>
+<li>Cada día se calcula sin mirar el futuro, pero las métricas y la ventana de 4 años se eligieron conociendo la historia. Ese sesgo de selección no se puede eliminar del todo.</li>
+<li>El Fear &amp; Greed solo existe desde febrero de 2018. Antes, el termómetro usa 3 pilares.</li>
+<li>Contenido educativo, no es asesoramiento financiero.</li></ul></div>
+</section>
+
+<div class="card subbox">
+ <div><h3 class="brandfont">📬 Recibe el termómetro cada lunes</h3><p>La lectura de la semana, las 4 métricas clave y qué vigilar, en tu correo. Gratis.</p></div>
+ <iframe src="https://wheybitcoin.substack.com/embed" title="Suscripción a la newsletter de Whey Bitcoin" loading="lazy" scrolling="no"></iframe>
+</div>
 <div class="wfoot">
  <div class="fb"><img src="logo.png" alt=""><div class="wname brandfont">Whey <span>Bitcoin</span></div></div>
- <a class="cta" href="https://wheybitcoin.substack.com" target="_blank" rel="noopener">Recibe el termómetro cada lunes ↗</a>
+ <a class="cta" href="https://wheybitcoin.substack.com/subscribe" target="_blank" rel="noopener">Recibe el termómetro cada lunes ↗</a>
  <div class="disc">ⓘ Contenido educativo, no es asesoramiento financiero.</div>
 </div>
 <div class="status" id="status"></div>
 <div class="foot">
-<b>Cómo se calcula el termómetro:</b> media de las métricas de valoración que se actualizan solas (MVRV Z-Score, NUPL, MVRV, Mayer Multiple, precio/media 200 semanas, caída desde máximos, Puell aproximado, hashprice aproximado y Fear &amp; Greed). Cada una se sitúa en 5 zonas con umbrales orientativos de ciclos anteriores; 0 = muy barato, 100 = burbuja. Las métricas semanales o estáticas se muestran pero <b>no</b> entran en el cálculo.<br>
-<b>Fuentes en vivo:</b> Binance (precio, medias, Puell aprox.), Coin Metrics Community (MVRV, Z-Score, NUPL, coste medio; retraso ~1 día), alternative.me (Fear &amp; Greed), mempool.space (hashrate), Binance Futures (funding). <b>Datos semanales</b> (actualizados a mano cada lunes): flujos ETF (Farside), coste de corto y largo plazo, supply en beneficio y otras señales (Glassnode, CoinGlass, CryptoQuant y prensa). Si no hay conexión se muestran los valores de respaldo de la última actualización. No es asesoramiento de inversión.</div>
+<b>Cómo se calcula el termómetro:</b> media de 4 pilares con el mismo peso: valoración on-chain (MVRV), ciclo de precio (precio/media 200 semanas y Mayer Multiple), minería (Puell Multiple con la emisión teórica de cada época) y sentimiento (Fear &amp; Greed, media de 7 días). Cada métrica se expresa en percentil frente a sus últimos 4 años: 0 = lo más barato del ciclo, 100 = lo más caro. Sin histórico disponible se usa el método simple con umbrales fijos. Detalle y backtest en la pestaña «Método y backtest».<br>
+<b>Fuentes en vivo:</b> Binance y Coinbase (precio), Coin Metrics Community (histórico, MVRV y coste medio; retraso ~1 día), alternative.me (Fear &amp; Greed), mempool.space (red, minería y Lightning), Binance Futures (funding, open interest, long/short y taker), Deribit (DVOL) y DefiLlama (stablecoins). <b>Datos semanales</b> (actualizados a mano cada lunes): flujos ETF (Farside), coste de corto y largo plazo, supply en beneficio y otras señales (Glassnode, CoinGlass, CryptoQuant y prensa). Si no hay conexión se muestran los valores de respaldo de la última actualización. No es asesoramiento de inversión.</div>
 </div>
-
 <script>
 /* =====================================================================
-   ✏️  BLOQUE SEMANAL · lo único que se edita cada lunes
-   ===================================================================== */
+ ✏️ BLOQUE SEMANAL · lo único que se edita cada lunes
+ senales: la pestaña depende de "c" → Macro = Flujos·Macro · Derivados = Flujos·Derivados
+          Off-chain = Flujos·Dinero institucional · On-chain = Sentimiento
+ ===================================================================== */
 const WEEKLY={
-  fecha:"7 dic 2026",
-  lectura:"Bitcoin cotiza por debajo del coste medio de la red: el inversor medio está en pérdidas por primera vez desde 2023. El sentimiento está en miedo extremo y los ETF siguen con salidas netas. Históricamente, estas zonas han coincidido con las fases finales de los mercados bajistas, pero pueden durar meses y el precio puede caer más antes de girar.",
-  vigilar:["Reunión de la Fed del 9 de diciembre y dato de IPC del 10 de diciembre.","Si el precio recupera el coste medio de la red (zona de $52k).","Si se pierde el balanced price (~$38k), el último gran soporte on-chain.","Si los flujos de los ETF vuelven a ser positivos."],
-  etf:{musd:-1376,periodo:"1–4 dic",nota:"Salidas netas de los ETF de bitcoin al contado de EE. UU."},
-  onchain:{sth:65171,lth:48000,balanced:38000,supplyProfit:42,plRatio:.73},
-  senales:[
-    {n:"Tesorerías corporativas",c:"Off-chain",z:"DN",txt:"Presión vendedora",sub:"4–5 dic",d:"Metaplanet anuncia que podrá vender parte de sus BTC; Strategy, con un coste medio de $75.424, acumula pérdidas latentes."},
-    {n:"Ballenas 1k–10k BTC",c:"On-chain",z:"UP",txt:"+121.117 BTC",sub:"30 sep – 21 nov",d:"Acumulación durante la caída de noviembre. Pendiente de dato tras diciembre."},
-    {n:"Liquidaciones",c:"Derivados",z:"FL",txt:"Purga en ambos sentidos",sub:"4–6 dic",d:"Fuerte caída intradía seguida de un squeeze de cortos: se ha limpiado apalancamiento."},
-    {n:"Fed · 9 dic",c:"Macro",z:"DN",txt:"95,6%",sub:"prob. subida 25 pb",d:"Según CME FedWatch. Tipos más altos compiten con activos sin rendimiento."},
-    {n:"Bono EE. UU. 10 años",c:"Macro",z:"DN",txt:"> 5%",sub:"6 dic",d:"Rentabilidades altas restan atractivo a los activos de riesgo."}
-  ],
-  respaldo:{price:48505,chg24:10.18,ath:126198,dma200:71300,wma200:68323,dma365:null,mvrv:0.896,z:-0.17,nupl:-11.6,rp:52200,fg:4,hashEH:null,funding:null}
+ fecha:"7 dic 2026",
+ lectura:"Bitcoin cotiza por debajo del coste medio de la red: el inversor medio está en pérdidas por primera vez desde 2023. El sentimiento está en miedo extremo y los ETF siguen con salidas netas. Históricamente, estas zonas han coincidido con las fases finales de los mercados bajistas, pero pueden durar meses y el precio puede caer más antes de girar.",
+ vigilar:["Reunión de la Fed del 9 de diciembre y dato de IPC del 10 de diciembre.","Si el precio recupera el coste medio de la red (zona de $52k).","Si se pierde el balanced price (~$38k), el último gran soporte on-chain.","Si los flujos de los ETF vuelven a ser positivos."],
+ etf:{musd:-1376,periodo:"1–4 dic",nota:"Salidas netas de los ETF de bitcoin al contado de EE. UU."},
+ onchain:{sth:65171,lth:48000,balanced:38000,supplyProfit:42,plRatio:.73},
+ senales:[
+ {n:"Tesorerías corporativas",c:"Off-chain",z:"DN",txt:"Presión vendedora",sub:"4–5 dic",d:"Metaplanet anuncia que podrá vender parte de sus BTC; Strategy, con un coste medio de $75.424, acumula pérdidas latentes."},
+ {n:"Ballenas 1k–10k BTC",c:"On-chain",z:"UP",txt:"+121.117 BTC",sub:"30 sep – 21 nov",d:"Acumulación durante la caída de noviembre. Pendiente de dato tras diciembre."},
+ {n:"Liquidaciones",c:"Derivados",z:"FL",txt:"Purga en ambos sentidos",sub:"4–6 dic",d:"Fuerte caída intradía seguida de un squeeze de cortos: se ha limpiado apalancamiento."},
+ {n:"Fed · 9 dic",c:"Macro",z:"DN",txt:"95,6%",sub:"prob. subida 25 pb",d:"Según CME FedWatch. Tipos más altos compiten con activos sin rendimiento."},
+ {n:"Bono EE. UU. 10 años",c:"Macro",z:"DN",txt:"> 5%",sub:"6 dic",d:"Rentabilidades altas restan atractivo a los activos de riesgo."}
+ ],
+ respaldo:{price:48505,chg24:10.18,ath:126198,dma200:71300,wma200:68323,dma365:null,mvrv:0.896,z:-0.17,nupl:-11.6,rp:52200,fg:4,hashEH:null,funding:null}
 };
 /* ===================================================================== */
-
 const P_OLD=[["2013-01",20],["2013-04",139],["2013-07",106],["2013-10",204],["2013-12",754],["2014-03",457],["2014-06",640],["2014-09",386],["2014-12",320],["2015-03",244],["2015-06",263],["2015-09",236],["2015-12",430],["2016-03",416],["2016-06",673],["2016-09",609],["2016-12",964],["2017-03",1071],["2017-06",2480]];
 const P_STATIC_NEW=[["2017-09",4338],["2017-11",10233],["2017-12",13850],["2018-03",6925],["2018-06",6390],["2018-09",6625],["2018-12",3742],["2019-03",4105],["2019-06",10817],["2019-09",8294],["2019-12",7194],["2020-03",6438],["2020-06",9137],["2020-09",10784],["2020-12",28990],["2021-03",58918],["2021-06",35041],["2021-09",43790],["2021-10",61318],["2021-12",46306],["2022-03",45538],["2022-06",19785],["2022-09",19431],["2022-12",16547],["2023-03",28478],["2023-06",30477],["2023-09",26967],["2023-12",42265],["2024-03",71333],["2024-06",62678],["2024-09",63329],["2024-12",93429],["2025-03",82549],["2025-06",107135],["2025-09",114000],["2025-10",109500],["2025-12",88000],["2026-03",74170],["2026-06",62000],["2026-07",58500],["2026-08",77755],["2026-10",79000],["2026-11",59939],["2026-12",48505]];
 const ym=s=>{const[a,b]=s.split("-").map(Number);return a+(b-1)/12};
 const FALL=WEEKLY.respaldo,OC=WEEKLY.onchain;
-let D={...FALL},SRC={},SERIES=null;
-const SOURCES={binance:"Binance",cm:"Coin Metrics",fg:"alternative.me",mp:"mempool.space",fut:"Binance Futures"};
-
+let D={...FALL},SRC={},SERIES=null,H=null,RANGE=0;
+const SOURCES={binance:"Binance",coinbase:"Coinbase",cm:"Coin Metrics",fg:"alternative.me",mp:"mempool.space",fut:"Binance Futures",dvol:"Deribit",stable:"DefiLlama"};
 async function J(url,ms=9000){const c=new AbortController();const t=setTimeout(()=>c.abort(),ms);try{const r=await fetch(url,{signal:c.signal});if(!r.ok)throw new Error(r.status);return await r.json()}finally{clearTimeout(t)}}
 function cacheSet(k,v){try{localStorage.setItem("wb_"+k,JSON.stringify({t:Date.now(),v}))}catch(e){}}
 function cacheGet(k){try{return JSON.parse(localStorage.getItem("wb_"+k))}catch(e){return null}}
 async function source(key,fn){try{const v=await fn();cacheSet(key,v);SRC[key]={st:"ok",t:Date.now()};return v}
 catch(e){const c=cacheGet(key);if(c){SRC[key]={st:"cache",t:c.t};return c.v}SRC[key]={st:"ko"};return null}finally{renderStatus()}}
-const avg=a=>a.reduce((x,y)=>x+y,0)/a.length;
+const num=v=>v!=null&&isFinite(v);
+const avg=a=>{a=a.filter(num);return a.length?a.reduce((x,y)=>x+y,0)/a.length:null};
+const todayISO=()=>new Date().toISOString().slice(0,10);
+const settle=R=>R.map(x=>x.status=="fulfilled"?x.value:null);
 
+/* ---------- fuentes ---------- */
 async function getBinance(){
-  const [tk,d,w]=await Promise.all([J("https://api.binance.com/api/v3/ticker/24hr?symbol=BTCUSDT"),
-    J("https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&limit=1000"),J("https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1w&limit=1000")]);
-  const dc=d.map(k=>+k[4]),wc=w.map(k=>+k[4]);
-  return{price:+tk.lastPrice,chg24:+tk.priceChangePercent,ath:Math.max(FALL.ath,...w.map(k=>+k[2])),
-    dma200:avg(dc.slice(-200)),dma365:avg(dc.slice(-365)),wma200:avg(wc.slice(-200)),weekly:w.map(k=>[k[0],+k[4]])}}
-async function getCoinbasePrice(){const r=await J("https://api.exchange.coinbase.com/products/BTC-USD/ticker");return{price:+r.price}}
+ const [tk,d,w]=await Promise.all([J("https://api.binance.com/api/v3/ticker/24hr?symbol=BTCUSDT"),
+ J("https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&limit=1000"),J("https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1w&limit=1000")]);
+ const dc=d.map(k=>+k[4]),wc=w.map(k=>+k[4]);
+ return{price:+tk.lastPrice,chg24:+tk.priceChangePercent,ath:Math.max(FALL.ath,...w.map(k=>+k[2])),
+ dma200:avg(dc.slice(-200)),dma365:avg(dc.slice(-365)),wma200:avg(wc.slice(-200)),weekly:w.map(k=>[k[0],+k[4]])}}
+async function getCoinbase(){const r=await J("https://api.exchange.coinbase.com/products/BTC-USD/ticker");return{cbPrice:+r.price}}
 async function getCM(){
-  const u="https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=CapMrktCurUSD,CapMVRVCur,SplyCur&frequency=1d&start_time=2011-01-01&page_size=10000";
-  const r=await J(u,15000);const rows=r.data.filter(x=>x.CapMrktCurUSD&&x.CapMVRVCur);
-  const mc=rows.map(x=>+x.CapMrktCurUSD),m=avg(mc),sd=Math.sqrt(avg(mc.map(v=>(v-m)**2)));
-  const L=rows.at(-1),MC=+L.CapMrktCurUSD,MV=+L.CapMVRVCur,RC=MC/MV;
-  return{mvrv:MV,z:(MC-RC)/sd,nupl:(1-1/MV)*100,rp:RC/+L.SplyCur,cmDate:L.time.slice(0,10)}}
-async function getFG(){const r=await J("https://api.alternative.me/fng/?limit=1");return{fg:+r.data[0].value}}
-async function getMP(){const r=await J("https://mempool.space/api/v1/mining/hashrate/1w");return{hashEH:r.currentHashrate/1e18}}
-async function getFut(){const r=await J("https://fapi.binance.com/fapi/v1/premiumIndex?symbol=BTCUSDT");return{funding:+r.lastFundingRate*100}}
+ const u="https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=PriceUSD,CapMVRVCur,SplyCur&frequency=1d&start_time=2010-07-01&page_size=10000";
+ const r=await J(u,20000);const rows=r.data.filter(x=>+x.PriceUSD>0&&+x.CapMVRVCur>0&&+x.SplyCur>0);
+ if(rows.length<1500)throw new Error("cm");
+ return{t:rows.map(x=>x.time.slice(0,10)),p:rows.map(x=>+(+x.PriceUSD).toPrecision(7)),mv:rows.map(x=>+(+x.CapMVRVCur).toPrecision(6)),sp:rows.map(x=>Math.round(+x.SplyCur))}}
+async function getFG(){const r=await J("https://api.alternative.me/fng/?limit=0",12000);
+ const a=r.data.map(x=>[new Date(+x.timestamp*1000).toISOString().slice(0,10),+x.value]).reverse();return{fg:a.at(-1)[1],fgH:a}}
+async function getMP(){const B="https://mempool.space/api";
+ const [da,bl,fe,mp,hr,po,ln]=settle(await Promise.allSettled([J(B+"/v1/difficulty-adjustment"),J(B+"/v1/blocks"),J(B+"/v1/fees/recommended"),J(B+"/mempool"),J(B+"/v1/mining/hashrate/1y",12000),J(B+"/v1/mining/pools/1w"),J(B+"/v1/lightning/statistics/latest")]));
+ if(![da,bl,fe,mp,hr,po,ln].some(Boolean))throw new Error("mp");const o={};
+ if(hr&&hr.currentHashrate){o.hashEH=hr.currentHashrate/1e18;const now=Date.now()/1000,a=hr.hashrates||[];const m=d=>avg(a.filter(x=>x.timestamp>now-d*86400).map(x=>x.avgHashrate/1e18));o.ma30=m(30);o.ma60=m(60)}
+ if(da)o.diff={prog:da.progressPercent,chg:da.difficultyChange,rem:da.remainingBlocks,date:da.estimatedRetargetDate,tavg:da.timeAvg/60000};
+ if(bl&&bl[0])o.tip={h:bl[0].height,ts:bl[0].timestamp};
+ if(fe)o.fees=fe;
+ if(mp)o.mem={n:mp.count,vmb:mp.vsize/1e6};
+ if(po&&po.pools&&po.pools.length){const tot=po.pools.reduce((s,x)=>s+x.blockCount,0);const s=po.pools.map(x=>({n:x.name,s:x.blockCount/tot*100})).sort((a,b)=>b.s-a.s);o.pools={top:s[0],top2:s[0].s+(s[1]?s[1].s:0)}}
+ if(ln&&ln.latest)o.ln={cap:ln.latest.total_capacity/1e8,nodes:ln.latest.node_count,ch:ln.latest.channel_count};
+ return o}
+async function getFut(){const B="https://fapi.binance.com";
+ const [pi,oi,ls,tk]=settle(await Promise.allSettled([J(B+"/fapi/v1/premiumIndex?symbol=BTCUSDT"),J(B+"/futures/data/openInterestHist?symbol=BTCUSDT&period=1d&limit=30"),J(B+"/futures/data/globalLongShortAccountRatio?symbol=BTCUSDT&period=1d&limit=30"),J(B+"/futures/data/takerlongshortRatio?symbol=BTCUSDT&period=1d&limit=7")]));
+ if(![pi,oi,ls,tk].some(Boolean))throw new Error("fut");const o={};
+ if(pi)o.funding=+pi.lastFundingRate*100;
+ if(oi&&oi.length){const a=oi.map(x=>+x.sumOpenInterestValue);o.oi=a.at(-1);o.oiChg=(a.at(-1)/a[0]-1)*100;o.oiH=a}
+ if(ls&&ls.length){o.longPct=+ls.at(-1).longAccount*100;o.lsH=ls.map(x=>+x.longAccount*100)}
+ if(tk&&tk.length)o.taker=avg(tk.map(x=>+x.buySellRatio));
+ return o}
+async function getDVOL(){const e=Date.now(),s=e-45*864e5;const r=await J(`https://www.deribit.com/api/v2/public/get_volatility_index_data?currency=BTC&start_timestamp=${s}&end_timestamp=${e}&resolution=1D`);
+ const a=r.result.data.map(x=>+x[4]);if(!a.length)throw new Error("dvol");return{dvol:a.at(-1),dvolH:a,dvolChg:a.at(-1)-a[Math.max(0,a.length-31)]}}
+async function getStable(){const r=await J("https://stablecoins.llama.fi/stablecoincharts/all",15000);
+ const a=r.map(x=>+((x.totalCirculatingUSD||{}).peggedUSD||0)).filter(v=>v>0);if(a.length<40)throw new Error("st");return{stab:a.at(-1),stabChg:(a.at(-1)/a.at(-31)-1)*100,stabH:a.slice(-90)}}
 
-async function loadAll(){
-  SRC={};renderStatus();setLive("load","Cargando datos en vivo…");
-  const [bn,cm,fg,mp,fu]=await Promise.all([source("binance",getBinance),source("cm",getCM),source("fg",getFG),source("mp",getMP),source("fut",getFut)]);
-  D={...FALL};
-  if(bn){Object.assign(D,bn);SERIES=bn.weekly}else{const cb=await source("coinbase",getCoinbasePrice);if(cb)Object.assign(D,cb)}
-  [cm,fg,mp,fu].forEach(x=>x&&Object.assign(D,x));render();
-}
-
-const ZL=["MUY BARATO","BARATO","NEUTRAL","CARO","BURBUJA"],ZC=["--dv","--v","--n","--c","--b"];
-const FGL=["MIEDO EXTREMO","MIEDO","NEUTRAL","CODICIA","CODICIA EXTREMA"];
+/* ---------- histórico y termómetro ---------- */
+const HALV=[["2012-11-28",50],["2016-07-09",25],["2020-05-11",12.5],["2024-04-20",6.25],["2028-04-15",3.125]];
+const subsidy=d=>{for(const[h,s] of HALV)if(d<h)return s;return 1.5625};
+function sma(a,n){const o=new Array(a.length).fill(null);let s=0;for(let i=0;i<a.length;i++){s+=a[i];if(i>=n)s-=a[i-n];if(i>=n-1)o[i]=s/n}return o}
+function rollPct(a,win=1460,minObs=730){const o=new Array(a.length).fill(null);
+ for(let i=0;i<a.length;i++){const v=a[i];if(!num(v))continue;let c=0,lt=0,eq=0;
+ for(let j=Math.max(0,i-win+1);j<=i;j++){const x=a[j];if(!num(x))continue;c++;if(x<v)lt++;else if(x===v)eq++}
+ if(c>=minObs)o[i]=(lt+.5*eq)/c*100}return o}
 function place(v,cuts,range){let i=cuts.filter(c=>v>=c).length;const lo=i==0?range[0]:cuts[i-1],hi=i==4?range[1]:cuts[i];return{seg:i,pos:Math.min(.97,Math.max(.03,(v-lo)/(hi-lo)))}}
+const CUT={mvrv:[[1,1.5,2.5,3.5],[.6,5]],z:[[0,1,3,6],[-1.5,9]],nupl:[[0,25,50,75],[-30,90]],w200:[[1,1.5,3,5],[.6,7]],mayer:[[.6,1,1.5,2.4],[.4,3.5]],dd:[[-70,-45,-20,-5],[-90,0]],puell:[[.5,.8,1.5,3],[.3,5]],fg:[[25,45,55,75],[0,100]],hp:[[25,40,55,75],[10,100]]};
+const sc5=(v,key)=>{if(!num(v))return null;const q=place(v,...CUT[key]);return(q.seg+q.pos)/5*100};
+function buildHistory(cm,fgH,live){
+ const t=[...cm.t],p=[...cm.p],sp=[...cm.sp],rc=cm.p.map((x,i)=>x*cm.sp[i]/cm.mv[i]),nCM=t.length;
+ if(num(live)&&todayISO()>t.at(-1)){t.push(todayISO());p.push(live);sp.push(sp.at(-1));rc.push(rc.at(-1))}
+ else if(num(live)){p[p.length-1]=live}
+ const n=t.length,mc=p.map((x,i)=>x*sp[i]),mv=mc.map((x,i)=>x/rc[i]),rp=rc.map((x,i)=>x/sp[i]);
+ const d200=sma(p,200),d365=sma(p,365),w200=sma(p,1400);
+ const w200r=p.map((x,i)=>w200[i]?x/w200[i]:null),mayer=p.map((x,i)=>d200[i]?x/d200[i]:null);
+ const iss=p.map((x,i)=>x*144*subsidy(t[i])),i365=sma(iss,365),puell=iss.map((x,i)=>i365[i]?x/i365[i]:null);
+ const z=new Array(n).fill(null);let mean=0,M2=0;
+ for(let i=0;i<n;i++){const d=mc[i]-mean;mean+=d/(i+1);M2+=d*(mc[i]-mean);const sd=Math.sqrt(M2/(i+1));if(i>365&&sd>0)z[i]=(mc[i]-rc[i])/sd}
+ const ath=[];let a=0;p.forEach(x=>{a=Math.max(a,x);ath.push(a)});
+ const fm=new Map(fgH||[]),fgr=t.map(d=>fm.has(d)?fm.get(d):null);
+ if(fgr.at(-1)==null&&num(D.fg)&&fgH&&fgH.length)fgr[n-1]=D.fg;
+ const fg7=fgr.map((_,i)=>fgr[i]==null&&i<n-1?null:avg(fgr.slice(Math.max(0,i-6),i+1)));
+ const pmv=rollPct(mv),pw=rollPct(w200r),pm=rollPct(mayer),ppu=rollPct(puell),pz=rollPct(z);
+ const P={val:pmv,cyc:pw.map((x,i)=>avg([x,pm[i]])),min:ppu,sen:fg7};
+ const v2=t.map((_,i)=>{const q=[P.val[i],P.cyc[i],P.min[i],P.sen[i]].filter(num);return q.length>=2?avg(q):null});
+ const v1=t.map((_,i)=>{const q=[sc5(mv[i],"mvrv"),sc5(z[i],"z"),sc5((1-1/mv[i])*100,"nupl"),sc5(w200r[i],"w200"),sc5(mayer[i],"mayer"),sc5((p[i]/ath[i]-1)*100,"dd"),sc5(d365[i]?p[i]/d365[i]:null,"puell"),sc5(fgr[i],"fg")].filter(num);return q.length>=5?avg(q):null});
+ return{t,p,sp,mv,rp,z,w200,d200,d365,w200r,mayer,puell,ath,fgr,fg7,pmv,pw,pm,ppu,pz,P,v1,v2,nCM,n}}
+/* ---------- carga ---------- */
+async function loadAll(){
+ SRC={};renderStatus();setLive("load","Cargando datos en vivo…");
+ const [bn,cb,cm,fg,mp,fu,dv,stb]=await Promise.all([source("binance",getBinance),source("coinbase",getCoinbase),source("cm",getCM),source("fg",getFG),source("mp",getMP),source("fut",getFut),source("dvol",getDVOL),source("stable",getStable)]);
+ D={...FALL};SERIES=null;
+ if(bn){Object.assign(D,bn);SERIES=bn.weekly}else if(cb){D.price=cb.cbPrice;D.chg24=null}
+ if(cb)D.cbPrice=cb.cbPrice;
+ [fg,mp,fu,dv,stb].forEach(x=>x&&Object.assign(D,x));
+ H=null;
+ if(cm){try{H=buildHistory(cm,fg?fg.fgH:null,(bn||cb)?D.price:null);const L=H.n-1;
+ Object.assign(D,{price:H.p[L],rp:H.rp[L],mvrv:H.mv[L],z:H.z[L],nupl:(1-1/H.mv[L])*100,dma200:H.d200[L],dma365:H.d365[L],wma200:H.w200[L],ath:Math.max(D.ath,H.ath[L]),cmDate:H.t[H.nCM-1],sply:H.sp[L]})}catch(e){console.error(e);H=null}}
+ render();
+}
+/* ---------- formato ---------- */
+const ZL=["MUY BARATO","BARATO","NEUTRAL","CARO","BURBUJA"],ZC=["--dv","--v","--n","--c","--b"],ZH=["#10d39a","#7be08f","#f5c451","#ff9a52","#ff4f6e"];
+const FGL=["MIEDO EXTREMO","MIEDO","NEUTRAL","CODICIA","CODICIA EXTREMA"];
+const MES=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
 const $=n=>"$"+Math.round(n).toLocaleString("es-ES");
-const k=n=>"$"+(n/1000).toFixed(1).replace(".",",")+"k";
-const f=(n,d=2)=>n.toFixed(d).replace(".",",");
+const k=n=>num(n)?"$"+(n/1000).toFixed(1).replace(".",",")+"k":"—";
+const f=(n,d=2)=>num(n)?n.toFixed(d).replace(".",","):"—";
+const ent=n=>Math.round(n).toLocaleString("es-ES");
+const usd=n=>n>=1e12?"$"+f(n/1e12,2)+" bill.":n>=1e9?"$"+f(n/1e9,1)+" mil M":"$"+f(n/1e6,0)+" M";
+const sgn=(n,d=1)=>(n>=0?"+":"−")+f(Math.abs(n),d);
+const fmtD=s=>{const[y,m,d]=s.split("-").map(Number);return d+" "+MES[m-1]+" "+y};
+const zi=s=>Math.min(4,Math.max(0,Math.floor(s/20)));
+function scol(s){const x=Math.min(4,Math.max(0,(s-10)/20)),i=Math.min(3,Math.floor(x)),u=x-i;const A=ZH[i],B=ZH[i+1];
+ const h=(c,j)=>parseInt(c.slice(1+2*j,3+2*j),16);return`rgb(${[0,1,2].map(j=>Math.round(h(A,j)+(h(B,j)-h(A,j))*u)).join(",")})`}
+const pill=s=>num(s)?`<span class="pill" style="background:${scol(s)}">${Math.round(s)}</span>`:"—";
 const st=key=>SRC[key]?.st=="ok"?"live":SRC[key]?.st=="cache"?"cache":"static";
-const SL={live:"EN VIVO",weekly:"SEMANAL · "+WEEKLY.fecha,static:"RESPALDO · "+WEEKLY.fecha,cache:"CACHÉ"};
-
+const SL={live:"EN VIVO",weekly:"SEMANAL · "+WEEKLY.fecha,static:"RESPALDO · "+WEEKLY.fecha,cache:"CACHÉ",fixed:"HISTÓRICO"};
+function spark(a,col="#f7931a"){a=(a||[]).filter(num);if(a.length<2)return"";const mn=Math.min(...a),mx=Math.max(...a),W=240,Hh=36;
+ const pts=a.map((v,i)=>`${(i/(a.length-1)*W).toFixed(1)},${(Hh-2-(mx>mn?(v-mn)/(mx-mn):.5)*(Hh-4)).toFixed(1)}`).join(" ");
+ return`<svg class="spark" viewBox="0 0 ${W} ${Hh}" preserveAspectRatio="none" aria-hidden="true"><polyline fill="none" stroke="${col}" stroke-width="2" vector-effect="non-scaling-stroke" points="${pts}"/></svg>`}
+const last=a=>a?a[a.length-1]:null;
+/* ---------- métricas de valoración ---------- */
 function metrics(){
-  const p=D.price,bS=st("binance"),cS=st("cm");
-  const puell=D.dma365?p/D.dma365:null,hp=D.hashEH?450*p/(D.hashEH*1000):null;
-  return[
-  {id:"mvrv",auto:1,n:"MVRV",c:"On-chain",s:cS,v:D.mvrv,txt:f(D.mvrv,2),sub:"coste medio "+k(D.rp),cuts:[1,1.5,2.5,3.5],r:[.6,5],t:["<1","1–1,5","1,5–2,5","2,5–3,5",">3,5"],
-   d:"<b>Precio frente a lo que pagó de media cada holder.</b> Por debajo de 1, el inversor medio está en pérdidas: históricamente, zona de suelos."},
-  {id:"z",auto:1,n:"MVRV Z-Score",c:"On-chain",s:cS,v:D.z,txt:f(D.z),sub:cS=="live"?"":"estimado",cuts:[0,1,3,6],r:[-1.5,9],t:["<0","0–1","1–3","3–6",">6"],d:"Distancia entre valor de mercado y valor realizado, en desviaciones típicas. Los suelos históricos han estado por debajo de 0."},
-  {id:"nupl",auto:1,n:"NUPL",c:"On-chain",s:cS,v:D.nupl,txt:f(D.nupl,1)+"%",sub:D.nupl<0?"pérdida latente":"beneficio latente",cuts:[0,25,50,75],r:[-30,90],t:["<0","0–25%","25–50%","50–75%",">75%"],d:"Beneficio o pérdida no realizado medio. En negativo hubo capitulación en 2015, 2018/19 y 2022."},
-  {id:"w200",auto:1,n:"Precio / Media 200 semanas",c:"Ciclo",s:bS,v:p/D.wma200,txt:f(p/D.wma200)+"×",sub:"media "+k(D.wma200),cuts:[1,1.5,3,5],r:[.6,7],t:["<1","1–1,5","1,5–3","3–5",">5"],
-   d:"<b>La media de unos 4 años, un ciclo completo.</b> Ha marcado los suelos de todos los ciclos anteriores; muy por encima, euforia."},
-  {id:"mayer",auto:1,n:"Mayer Multiple",c:"Precio",s:bS,v:p/D.dma200,txt:f(p/D.dma200),sub:"media 200d "+k(D.dma200),cuts:[.6,1,1.5,2.4],r:[.4,3.5],t:["<0,6","0,6–1","1–1,5","1,5–2,4",">2,4"],d:"Precio frente a su media de 200 días."},
-  {id:"dd",auto:1,n:"Caída desde máximos",c:"Precio",s:bS,v:(p/D.ath-1)*100,txt:f((p/D.ath-1)*100,1)+"%",sub:"máx. "+k(D.ath),cuts:[-70,-45,-20,-5],r:[-90,0],t:["<−70%","−45/−70","−20/−45","−5/−20","Máx."],d:"Los mercados bajistas anteriores llegaron a caídas del 77% al 84%."},
-  puell?{id:"puell",auto:1,n:"Puell Multiple (aprox.)",c:"Minería",s:bS,v:puell,txt:f(puell),sub:"precio / media 365d",cuts:[.5,.8,1.5,3],r:[.3,5],t:["<0,5","0,5–0,8","0,8–1,5","1,5–3",">3"],d:"Ingresos de los mineros frente a su media anual (aproximado con emisión fija)."}
-       :{id:"puell",auto:1,n:"Puell Multiple (aprox.)",c:"Minería",s:"static",v:.62,txt:"≈0,6",sub:"estimado",cuts:[.5,.8,1.5,3],r:[.3,5],t:["<0,5","0,5–0,8","0,8–1,5","1,5–3",">3"],d:"Ingresos de los mineros frente a su media anual. Se calcula exacto con conexión."},
-  hp?{id:"hp",auto:1,n:"Hashprice (aprox.)",c:"Minería",s:st("mp"),v:hp,txt:"$"+f(hp,1),sub:"/PH/día",cuts:[25,40,55,75],r:[10,100],t:["<25","25–40","40–55","55–75",">75"],d:"Ingreso por unidad de potencia. Bajo = mineros en estrés y posibles ventas forzadas."}
-     :{id:"hp",auto:1,n:"Hashprice (aprox.)",c:"Minería",s:"static",v:20.8,txt:"≈$21",sub:"/PH/día · estimado",cuts:[25,40,55,75],r:[10,100],t:["<25","25–40","40–55","55–75",">75"],d:"Ingreso por unidad de potencia. Se calcula con conexión."},
-  {id:"fg",auto:1,n:"Fear & Greed",c:"Sentimiento",s:st("fg"),v:D.fg,txt:String(D.fg),sub:"/ 100",cuts:[25,45,55,75],r:[0,100],t:["0–24","25–44","45–54","55–74","75–100"],tl:FGL,
-   d:"<b>El estado de ánimo del mercado.</b> El miedo extremo suele aparecer cerca de los suelos; la codicia extrema, cerca de los techos."},
-  {id:"lth",n:"Precio / Coste largo plazo",c:"On-chain",s:"weekly",v:p/OC.lth,txt:f(p/OC.lth)+"×",sub:"coste "+k(OC.lth),cuts:[1,1.5,3,5],r:[.6,7],t:["<1","1–1,5","1,5–3","3–5",">5"],d:"Precio frente al coste de quien lleva más de 155 días. En los suelos de 2015, 2018 y 2022 el precio cayó por debajo."},
-  {id:"sth",n:"Precio / Coste corto plazo",c:"On-chain",s:"weekly",v:p/OC.sth,txt:f(p/OC.sth)+"×",sub:"coste "+k(OC.sth),cuts:[.85,1,1.2,1.4],r:[.6,2],t:["<0,85","0,85–1","1–1,2","1,2–1,4",">1,4"],d:"Precio frente al coste de los compradores recientes. Por debajo, los nuevos están en pérdidas y tienden a vender en los rebotes."},
-  {id:"sp",n:"Supply en beneficio",c:"On-chain",s:"weekly",v:OC.supplyProfit,txt:"≈"+OC.supplyProfit+"%",sub:"",cuts:[50,70,85,95],r:[30,100],t:["<50%","50–70%","70–85%","85–95%",">95%"],d:"Porcentaje de bitcoins que hoy valen más que cuando se movieron por última vez."},
-  {id:"pl",n:"Ratio beneficio / pérdida",c:"On-chain",s:"weekly",v:OC.plRatio,txt:"≈"+f(OC.plRatio),sub:"",cuts:[1,2,5,10],r:[.3,15],t:["<1","1–2","2–5","5–10",">10"],d:"BTC en beneficio frente a BTC en pérdida. Por debajo de 1, hay más en pérdidas."}
-  ].map(m=>({...m,...place(m.v,m.cuts,m.r)}))}
-
-function flows(){
-  const p=D.price,up200=p>D.dma200,upW=p>D.wma200,tr=up200&&upW?"UP":(!up200&&!upW?"DN":"FL");
-  const fr=D.funding,fz=fr==null?null:(fr<0?"UP":fr>.02?"DN":"FL");
-  return[
-  {n:"Tendencia",c:"Precio",s:st("binance"),z:tr,txt:tr=="UP"?"Alcista":tr=="DN"?"Bajista":"Mixta",sub:`${up200?">":"<"} media 200d · ${upW?">":"<"} media 200s`,d:"El giro solo se confirma al recuperar ambas medias."},
-  fr!=null?{n:"Funding perpetuos",c:"Derivados",s:st("fut"),z:fz,txt:f(fr,4)+"%",sub:"cada 8h",d:fr<0?"Negativo: el mercado de futuros está posicionado corto (combustible para rebotes).":fr>.02?"Alto: exceso de largos apalancados.":"Neutral: sin exceso de apalancamiento."}:null,
-  {n:"Flujos ETF spot EE. UU.",c:"Off-chain",s:"weekly",z:WEEKLY.etf.musd>=0?"UP":"DN",txt:etfTxt(),sub:WEEKLY.etf.periodo,d:WEEKLY.etf.nota},
-  ...WEEKLY.senales.map(x=>({...x,s:"weekly"}))].filter(Boolean)}
+ const p=D.price,bS=H?st("cm"):st("binance"),cS=st("cm"),L=H?H.n-1:null,P=a=>H?a[L]:null;
+ const puell=H?H.puell[L]:(D.dma365?p/D.dma365:null),hp=D.hashEH?450*p/(D.hashEH*1000):null;
+ const M=[
+ {id:"mvrv",g:"onc",pil:1,n:"MVRV",c:"On-chain",s:cS,v:D.mvrv,pct:P(H&&H.pmv),txt:f(D.mvrv,2),sub:"coste medio "+k(D.rp),key:"mvrv",t:["<1","1–1,5","1,5–2,5","2,5–3,5",">3,5"],ref:"<1 suelo · >3,5 techo",
+ d:"<b>Precio frente a lo que pagó de media cada holder.</b> Por debajo de 1, el inversor medio está en pérdidas: históricamente, zona de suelos. Sus techos bajan cada ciclo: 4,9 en 2017, 4,0 en 2021 y 2,8 en 2024."},
+ {id:"z",g:"onc",n:"MVRV Z-Score",c:"On-chain",s:cS,v:D.z,pct:P(H&&H.pz),txt:f(D.z),sub:cS=="live"?"":"estimado",key:"z",t:["<0","0–1","1–3","3–6",">6"],ref:"<0 suelo · >7 techo clásico",d:"Distancia entre valor de mercado y valor realizado, en desviaciones típicas. Variante del MVRV: no suma peso extra al termómetro. Su pico de 2024 fue 3,5, lejos del 7 clásico."},
+ {id:"nupl",g:"onc",n:"NUPL",c:"On-chain",s:cS,v:D.nupl,pct:P(H&&H.pmv),txt:f(D.nupl,1)+"%",sub:D.nupl<0?"pérdida latente":"beneficio latente",key:"nupl",t:["<0","0–25%","25–50%","50–75%",">75%"],ref:"<0 capitulación",d:"Beneficio o pérdida no realizado medio. Es 1 − 1/MVRV: misma información que el MVRV en otra escala."},
+ {id:"w200",g:"cyc",pil:1,n:"Precio / Media 200 semanas",c:"Ciclo",s:bS,v:p/D.wma200,pct:P(H&&H.pw),txt:f(p/D.wma200)+"×",sub:"media "+k(D.wma200),key:"w200",t:["<1","1–1,5","1,5–3","3–5",">5"],ref:"<1 suelo",
+ d:"<b>La media de unos 4 años, un ciclo completo.</b> Ha marcado los suelos de todos los ciclos anteriores; muy por encima, euforia."},
+ {id:"mayer",g:"cyc",pil:1,n:"Mayer Multiple",c:"Ciclo",s:bS,v:p/D.dma200,pct:P(H&&H.pm),txt:f(p/D.dma200),sub:"media 200d "+k(D.dma200),key:"mayer",t:["<0,6","0,6–1","1–1,5","1,5–2,4",">2,4"],ref:">2,4 sobrecalentado",d:"Precio frente a su media de 200 días."},
+ {id:"puell",g:"cyc",pil:1,n:"Puell Multiple",c:"Minería",s:H?cS:"static",v:puell||.62,pct:P(H&&H.ppu),txt:num(puell)?f(puell):"≈0,6",sub:H?"emisión teórica":"aprox.",key:"puell",t:["<0,5","0,5–0,8","0,8–1,5","1,5–3",">3"],ref:"<0,5 mineros en estrés",d:"Ingresos diarios de los mineros por emisión frente a su media anual. Se calcula con la emisión de cada época (50 → 3,125 BTC por bloque), sin comisiones."},
+ {id:"dd",g:"cyc",n:"Caída desde máximos",c:"Precio",s:bS,v:(p/D.ath-1)*100,txt:f((p/D.ath-1)*100,1)+"%",sub:"máx. "+k(D.ath),key:"dd",t:["<−70%","−45/−70","−20/−45","−5/−20","Máx."],d:"Los mercados bajistas anteriores llegaron a caídas del 77% al 84%. No entra en el termómetro: marca «burbuja» en cualquier máximo, también al inicio de un ciclo."},
+ {id:"fg",n:"Fear & Greed",c:"Sentimiento",s:st("fg"),v:D.fg,txt:String(D.fg),sub:"/ 100",key:"fg",t:["0–24","25–44","45–54","55–74","75–100"],tl:FGL,pil:1,
+ d:"<b>El estado de ánimo del mercado.</b> El miedo extremo suele aparecer cerca de los suelos; la codicia extrema, cerca de los techos."},
+ {id:"lth",g:"hold",n:"Precio / Coste largo plazo",c:"On-chain",s:"weekly",v:p/OC.lth,txt:f(p/OC.lth)+"×",sub:"coste "+k(OC.lth),key:"w200",t:["<1","1–1,5","1,5–3","3–5",">5"],d:"Precio frente al coste de quien lleva más de 155 días. En los suelos de 2015, 2018 y 2022 el precio cayó por debajo."},
+ {id:"sth",g:"hold",n:"Precio / Coste corto plazo",c:"On-chain",s:"weekly",v:p/OC.sth,txt:f(p/OC.sth)+"×",sub:"coste "+k(OC.sth),cuts:[[.85,1,1.2,1.4],[.6,2]],t:["<0,85","0,85–1","1–1,2","1,2–1,4",">1,4"],d:"Precio frente al coste de los compradores recientes. Por debajo, los nuevos están en pérdidas y tienden a vender en los rebotes."},
+ {id:"sp",g:"hold",n:"Supply en beneficio",c:"On-chain",s:"weekly",v:OC.supplyProfit,txt:"≈"+OC.supplyProfit+"%",sub:"",cuts:[[50,70,85,95],[30,100]],t:["<50%","50–70%","70–85%","85–95%",">95%"],d:"Porcentaje de bitcoins que hoy valen más que cuando se movieron por última vez."},
+ {id:"pl",g:"hold",n:"Ratio beneficio / pérdida",c:"On-chain",s:"weekly",v:OC.plRatio,txt:"≈"+f(OC.plRatio),sub:"",cuts:[[1,2,5,10],[.3,15]],t:["<1","1–2","2–5","5–10",">10"],d:"BTC en beneficio frente a BTC en pérdida. Por debajo de 1, hay más en pérdidas."}];
+ return M.map(m=>{const cr=m.cuts||CUT[m.key];const q=num(m.v)?place(m.v,...cr):{seg:2,pos:.5};return{...m,...q}})}
+function card(m){const up=num(m.pct);let seg=m.seg,pos=m.pos,ticks=m.t;
+ if(up){seg=zi(m.pct);pos=Math.min(.97,Math.max(.03,(m.pct-seg*20)/20));ticks=["p0–20","p20–40","p40–60","p60–80","p80–100"]}
+ const c=ZC[seg],lab=(m.tl||ZL)[seg];
+ return`<div class="m" style="--z:var(${c})"><div class="mh"><div><div class="mt">${m.n}</div><div class="mc">${m.c}<span class="src ${m.s}">${SL[m.s]}</span>${m.pil?`<span class="src pilb">🌡️ PILAR</span>`:""}</div></div><span class="tag">${lab}</span></div>
+ <div class="mv">${m.txt}<small>${m.sub}</small></div>
+ <div class="track">${ZC.map((x,i)=>`<div class="${i==seg?"on":""}" style="background:var(${x})"></div>`).join("")}<span class="dot" style="left:${(seg+pos)/5*100}%"></span></div>
+ <div class="ticks">${ticks.map(t=>`<span>${t}</span>`).join("")}</div>
+ ${up?`<div class="pctl">Percentil frente a los últimos 4 años: <b>${Math.round(m.pct)}</b>${m.ref?" · referencia clásica: "+m.ref:""}</div>`:""}<div class="md">${m.d}</div>${m.spark||""}</div>`}
+const FZ={UP:["--dv","ALCISTA"],FL:["--n","NEUTRAL"],DN:["--b","BAJISTA"],IN:["--up","INFO"],OK:["--dv","OK"],WA:["--n","ATENCIÓN"],AL:["--b","ALERTA"]};
+function fcard(m){const z=FZ[m.z]||FZ.IN;return`<div class="m" style="--z:var(${z[0]})"><div class="mh"><div><div class="mt">${m.n}</div><div class="mc">${m.c}<span class="src ${m.s}">${SL[m.s]}</span></div></div><span class="tag">${m.tag||z[1]}</span></div>
+ <div class="mv">${m.txt}<small>${m.sub||""}</small></div><div class="md">${m.d}</div>${m.spark||""}</div>`}
 const etfTxt=()=>(WEEKLY.etf.musd>=0?"+":"−")+"$"+Math.abs(WEEKLY.etf.musd).toLocaleString("es-ES")+"M";
-const FZ={UP:["--dv","ALCISTA"],FL:["--n","NEUTRAL"],DN:["--b","BAJISTA"]};
-
-function card(m,key){const c=ZC[m.seg],lab=(m.tl||ZL)[m.seg];
-  return`<div class="m" style="--z:var(${c})"><div class="mh"><div><div class="mt">${m.n}</div><div class="mc">${m.c}<span class="src ${m.s}">${SL[m.s]}</span></div></div><span class="tag">${lab}</span></div>
-  <div class="mv">${m.txt}<small>${m.sub}</small></div>
-  <div class="track">${ZC.map((x,i)=>`<div class="${i==m.seg?"on":""}" style="background:var(${x})"></div>`).join("")}<span class="dot" style="left:${(m.seg+m.pos)/5*100}%"></span></div>
-  <div class="ticks">${m.t.map(t=>`<span>${t}</span>`).join("")}</div><div class="md">${m.d}</div></div>`}
-function fcard(m){return`<div class="m" style="--z:var(${FZ[m.z][0]})"><div class="mh"><div><div class="mt">${m.n}</div><div class="mc">${m.c}<span class="src ${m.s}">${SL[m.s]}</span></div></div><span class="tag">${FZ[m.z][1]}</span></div>
-  <div class="mv">${m.txt}<small>${m.sub}</small></div><div class="md">${m.d}</div></div>`}
-
+const wk=c=>WEEKLY.senales.filter(x=>x.c==c).map(x=>({...x,s:"weekly"}));
+const grid=(id,arr,fn,msg)=>{document.getElementById(id).innerHTML=arr.length?arr.map(fn).join(""):`<div class="empty">${msg||"Sin datos ahora mismo. Pulsa ⟳ Actualizar."}</div>`};
+/* ---------- flujos, sentimiento y red ---------- */
+function flowCards(){const p=D.price,C=[],R=[];
+ C.push({n:"Flujos ETF spot EE. UU.",c:"Off-chain",s:"weekly",z:WEEKLY.etf.musd>=0?"UP":"DN",txt:etfTxt(),sub:WEEKLY.etf.periodo,d:"<b>Quién compra o vende vía ETF.</b> "+WEEKLY.etf.nota});
+ if(num(D.stab))C.push({n:"Stablecoins en circulación",c:"Liquidez",s:st("stable"),z:D.stabChg>1?"UP":D.stabChg<-1?"DN":"FL",txt:usd(D.stab),sub:sgn(D.stabChg)+"% en 30 días",spark:spark(D.stabH,"#4fb3ff"),d:"Dólares digitales listos para comprar cripto. Si crecen, entra liquidez nueva; si se reducen, sale."});
+ if(num(D.cbPrice)&&SRC.binance?.st=="ok"&&SRC.coinbase?.st=="ok"){const pr=(D.cbPrice/p-1)*100;C.push({n:"Prima de Coinbase",c:"Demanda EE. UU.",s:"live",z:pr>.05?"UP":pr<-.05?"DN":"FL",txt:sgn(pr,3)+"%",sub:"Coinbase USD frente a Binance USDT",d:"Positiva: el comprador estadounidense (incluidos los ETF) paga más que el resto. Es aproximada, porque compara USD con USDT."})}
+ C.push(...wk("Off-chain"));
+ const t=(D.dma200&&D.wma200)?(p>D.dma200&&p>D.wma200?"UP":p<D.dma200&&p<D.wma200?"DN":"FL"):"FL";
+ R.push({n:"Tendencia",c:"Precio",s:H?st("cm"):st("binance"),z:t,txt:t=="UP"?"Alcista":t=="DN"?"Bajista":"Mixta",sub:`${p>D.dma200?">":"<"} media 200d · ${p>D.wma200?">":"<"} media 200s`,d:"El giro solo se confirma al recuperar ambas medias."});
+ if(num(D.funding)){const fr=D.funding;R.push({n:"Funding de perpetuos",c:"Derivados",s:st("fut"),z:fr<0?"UP":fr>.02?"DN":"FL",txt:f(fr,4)+"%",sub:"cada 8h · Binance",d:fr<0?"Negativo: el mercado de futuros está posicionado corto (combustible para rebotes).":fr>.02?"Alto: exceso de largos apalancados.":"Neutral: sin exceso de apalancamiento."})}
+ if(num(D.oi))R.push({n:"Open interest",c:"Derivados",s:st("fut"),z:"IN",txt:usd(D.oi),sub:sgn(D.oiChg)+"% en 30 días · Binance",spark:spark(D.oiH,"#ff9a52"),d:"Dinero abierto en futuros perpetuos. Si sube con el precio, la subida va apalancada. Si cae con fuerza, se ha limpiado apalancamiento."});
+ if(num(D.taker))R.push({n:"Compras / ventas agresivas",c:"Derivados",s:st("fut"),z:D.taker>1.03?"UP":D.taker<.97?"DN":"FL",txt:f(D.taker,2),sub:"ratio taker · media 7 días",d:"Por encima de 1, dominan las órdenes de compra a mercado; por debajo, las de venta."});
+ if(num(D.dvol))R.push({n:"Volatilidad implícita (DVOL)",c:"Opciones",s:st("dvol"),z:"IN",txt:f(D.dvol,1),sub:sgn(D.dvolChg)+" pts en 30 días · Deribit",spark:spark(D.dvolH,"#b48cff"),d:"Volatilidad que esperan las opciones a 30 días, anualizada. Muy baja suele preceder movimientos fuertes; muy alta, pánico o euforia."});
+ R.push(...wk("Derivados"));
+ return{C,R,M:wk("Macro")}}
+function senCards(){const S=[],M=metrics(),fg=M.find(m=>m.id=="fg");
+ const fh=(D.fgH||[]).map(x=>x[1]);fg.spark=fh.length?spark(fh.slice(-30),"#f5c451"):"";
+ const out=[card(fg)];
+ if(fh.length>=30){const a30=avg(fh.slice(-30));let s=0;for(let i=fh.length-1;i>=0&&fh[i]<25;i--)s++;
+ S.push({n:"Fear & Greed · media 30 días",c:"Sentimiento",s:st("fg"),z:a30<25?"UP":a30>75?"DN":"FL",tag:FGL[place(a30,...CUT.fg).seg],txt:f(a30,0),sub:"/ 100",d:"Suaviza el ruido diario. Lectura contraria: miedo prolongado, oportunidad; euforia prolongada, riesgo."});
+ S.push({n:"Racha de miedo extremo",c:"Sentimiento",s:st("fg"),z:s>=14?"UP":"IN",txt:s+" días",sub:"seguidos por debajo de 25",d:"Las rachas largas de miedo extremo han aparecido en las fases finales de los mercados bajistas, aunque no marcan el día exacto del suelo."})}
+ if(num(D.longPct))S.push({n:"Cuentas largas en futuros",c:"Posicionamiento",s:st("fut"),z:D.longPct>60?"DN":D.longPct<45?"UP":"FL",txt:f(D.longPct,1)+"%",sub:"de las cuentas · Binance",spark:spark(D.lsH,"#4fb3ff"),d:"Lectura contraria: si casi todos los pequeños traders están largos, el mercado suele castigarlos. Más del 60% es exceso de optimismo."});
+ S.push(...wk("On-chain"));
+ return out.concat(S.map(fcard))}
+function netCards(){const N=[],p=D.price,mp=st("mp"),now=Date.now();
+ if(num(D.hashEH)){const r=num(D.ma30)&&num(D.ma60)?D.ma30/D.ma60:null;N.push({n:"Hashrate",c:"Seguridad",s:mp,z:r==null?"IN":r>=1?"OK":"WA",tag:r==null?"INFO":r>=1?"CRECIENDO":"CAPITULACIÓN",txt:ent(D.hashEH)+" EH/s",sub:r!=null?`media 30d ${sgn((r-1)*100)}% frente a 60d`:"",d:"Potencia de cálculo que protege la red. <b>Hash Ribbons:</b> si la media de 30 días cae por debajo de la de 60, hay mineros apagando máquinas (capitulación). Cuando vuelve a cruzar al alza, la capitulación ha terminado."})}
+ if(num(D.hashEH)){const hp=450*p/(D.hashEH*1000);N.push({n:"Hashprice (aprox.)",c:"Minería",s:mp,z:hp<35?"WA":"OK",tag:hp<35?"ESTRÉS":"OK",txt:"$"+f(hp,1),sub:"/PH/día",d:"Ingreso por unidad de potencia (sin comisiones). Bajo = mineros con márgenes estrechos y posibles ventas forzadas de BTC."})}
+ if(D.diff){const x=D.diff;N.push({n:"Próximo ajuste de dificultad",c:"Funcionamiento",s:mp,z:"IN",txt:sgn(x.chg,1)+"%",sub:f(x.prog,0)+"% del periodo completado",d:`Cada 2.016 bloques (~2 semanas) la red ajusta la dificultad para mantener 10 minutos por bloque. Faltan ${ent(x.rem)} bloques (≈ ${new Date(x.date).toLocaleDateString("es-ES",{day:"numeric",month:"short"})}).`});
+ N.push({n:"Tiempo medio por bloque",c:"Funcionamiento",s:mp,z:Math.abs(x.tavg-10)<1.5?"OK":"WA",txt:f(x.tavg,1)+" min",sub:"objetivo: 10 min",d:"Si los bloques salen más rápido de 10 minutos, el hashrate está creciendo y la dificultad subirá; si van más lentos, bajará."})}
+ if(D.tip){const ago=(now/1000-D.tip.ts)/60;N.push({n:"Altura de bloque",c:"Funcionamiento",s:mp,z:ago>60?"WA":"OK",txt:"#"+ent(D.tip.h),sub:"último bloque hace "+Math.max(0,Math.round(ago))+" min",d:"Número de bloques minados desde 2009. Que pase más de una hora sin bloque es raro, pero no es una caída: es estadística."});
+ const rem=1050000-D.tip.h,dt=new Date(now+rem*(D.diff?D.diff.tavg:10)*60000);N.push({n:"Próximo halving",c:"Emisión",s:mp,z:"IN",txt:ent(rem)+" bloques",sub:"≈ "+MES[dt.getMonth()]+" "+dt.getFullYear(),d:"En el bloque 1.050.000 la recompensa pasará de 3,125 a 1,5625 BTC por bloque."})}
+ if(D.mem)N.push({n:"Mempool",c:"Congestión",s:mp,z:D.mem.vmb>150?"WA":"OK",txt:ent(D.mem.n)+" tx",sub:f(D.mem.vmb,0)+" vMB pendientes",d:"Transacciones esperando a entrar en un bloque. Cada bloque admite ~1 vMB."});
+ if(D.fees)N.push({n:"Comisiones",c:"Congestión",s:mp,z:D.fees.fastestFee>50?"WA":"OK",txt:D.fees.fastestFee+" sat/vB",sub:`1 h: ${D.fees.hourFee} · económica: ${D.fees.economyFee}`,d:"Lo que cuesta entrar en el próximo bloque. Comisiones bajas = red poco congestionada y uso on-chain tranquilo."});
+ if(D.pools){const q=D.pools;N.push({n:"Concentración minera",c:"Descentralización",s:mp,z:q.top2>=50||q.top.s>=40?"AL":q.top.s>=30?"WA":"OK",txt:f(q.top.s,1)+"%",sub:q.top.n+" · top 2: "+f(q.top2,1)+"%",d:"Cuota de bloques de la última semana del mayor pool. Si un pool o dos juntos superan el 50%, aumenta el riesgo teórico de censura o reorganización."})}
+ if(D.ln)N.push({n:"Lightning Network",c:"Adopción",s:mp,z:"IN",txt:ent(D.ln.cap)+" BTC",sub:ent(D.ln.nodes)+" nodos · "+ent(D.ln.ch)+" canales",d:"Capacidad pública de la red de pagos rápidos sobre Bitcoin. No incluye canales privados."});
+ const days=Math.floor((now-Date.UTC(2013,2,12))/864e5);
+ N.push({n:"Uptime de la red",c:"Fiabilidad",s:"fixed",z:"OK",txt:ent(days)+" días",sub:"sin interrupciones desde mar 2013",d:"Bitcoin solo ha tenido dos incidencias graves, en 2010 y 2013, y ambas se resolvieron en horas."});
+ if(num(D.sply))N.push({n:"Bitcoins emitidos",c:"Emisión",s:st("cm"),z:"IN",txt:f(D.sply/1e6,3)+" M",sub:f(D.sply/21e6*100,2)+"% de 21 M",d:"Monedas en circulación. El límite de 21 millones se alcanzará hacia 2140."});
+ return N}
+/* ---------- termómetro ---------- */
+const PN=[["val","Valoración on-chain","MVRV"],["cyc","Ciclo de precio","200 semanas + Mayer"],["min","Minería","Puell Multiple"],["sen","Sentimiento","Fear & Greed 7d"]];
+function thermo(){
+ if(H&&num(last(H.v2))){const L=H.n-1;return{sc:H.v2[L],v1:H.v1[L],mode:"v2",pil:Object.fromEntries(PN.map(([id])=>[id,H.P[id][L]]))}}
+ const A=metrics().filter(m=>m.pil||["z","nupl","dd"].includes(m.id)).filter(m=>num(m.v)).map(m=>(m.seg+m.pos)/5*100);
+ return{sc:avg(A),mode:"v1",pil:null}}
 function setLive(cls,txt){const el=document.getElementById("live");el.className="live "+cls;document.getElementById("upd").textContent=txt}
 function renderStatus(){document.getElementById("status").innerHTML=Object.entries(SOURCES).map(([kk,l])=>{const s=SRC[kk]?.st||"load";
-  const tx=s=="ok"?"✓":s=="cache"?"caché":s=="ko"?"respaldo":"…";return`<span class="chip ${s}"><i></i>${l} · ${tx}</span>`}).join("")}
-
+ const tx=s=="ok"?"✓":s=="cache"?"caché":s=="ko"?"sin conexión":"…";return`<span class="chip ${s}"><i></i>${l} · ${tx}</span>`}).join("")}
+/* ---------- render ---------- */
 function render(){
-  renderStatus();
-  const p=D.price,liveP=SRC.binance?.st=="ok"||SRC.coinbase?.st=="ok";
-  if(Object.keys(SRC).length)setLive(liveP?"ok":"ko",liveP?"En vivo · "+new Date().toLocaleString("es-ES",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})+(D.cmDate?" · on-chain a "+D.cmDate.split("-").reverse().join("/"):""):"Sin conexión · datos a "+WEEKLY.fecha);
-  document.getElementById("price").textContent=$(p);
-  const dd=(p/D.ath-1)*100;
-  document.getElementById("chg").innerHTML=(D.chg24!=null?`<span style="color:${D.chg24>=0?"var(--dv)":"var(--b)"}">${D.chg24>=0?"▲":"▼"} ${f(Math.abs(D.chg24))}% en 24h</span> · `:"")+`<span style="color:var(--b)">${f(dd,1)}% desde máximos</span>`;
-  document.getElementById("k_rp").textContent=k(D.rp);document.getElementById("k_w").textContent=k(D.wma200);document.getElementById("k_ath").textContent=k(D.ath);
-  const gap=(p/D.rp-1)*100;const al=document.getElementById("alert");
-  al.style.display=gap<10?"block":"none";
-  al.innerHTML=gap<0?`<b>⚠ El precio está un ${f(-gap,1)}% por debajo del coste medio de la red (${k(D.rp)}).</b> El inversor medio está en pérdidas. En ciclos anteriores esto ocurrió en las fases finales de los mercados bajistas, y el precio llegó a caer entre un 22% y un 45% por debajo de ese nivel antes de girar.`
-   :`<b>⚠ El precio está solo un ${f(gap,1)}% por encima del coste medio de la red (${k(D.rp)}).</b> Perderlo pondría al inversor medio en pérdidas.`;
-
-  const M=metrics(),A=M.filter(m=>m.auto);
-  const sc=Math.round(avg(A.map(m=>(m.seg+m.pos)/5*100))),zi=Math.min(4,Math.floor(sc/20));
-  document.getElementById("score").textContent=sc;document.getElementById("score").style.color=`var(${ZC[zi]})`;
-  document.getElementById("zone").innerHTML=`<span style="color:var(${ZC[zi]})">${ZL[zi].charAt(0)+ZL[zi].slice(1).toLowerCase()}</span>`;
-  document.getElementById("pin").style.left=Math.min(97,Math.max(3,sc))+"%";
-  const cheap=A.filter(m=>m.seg<=1).length,exp=A.filter(m=>m.seg>=3).length,lv=A.filter(m=>m.s=="live").length;
-  document.getElementById("tnote").innerHTML=`Combina <b>${A.length} métricas</b> que se actualizan solas (${lv} en vivo ahora): <b>${cheap}</b> en zona barata, <b>${A.length-cheap-exp}</b> neutrales y <b>${exp}</b> en zona cara.`;
-
-  document.getElementById("rdate").textContent="· "+WEEKLY.fecha;
-  document.getElementById("rtext").textContent=WEEKLY.lectura;
-  document.getElementById("rwatch").innerHTML=WEEKLY.vigilar.map(x=>`<li>${x}</li>`).join("");
-
-  const by=id=>M.find(m=>m.id==id);
-  const etf={n:"Flujos ETF",c:"Dinero institucional",s:"weekly",z:WEEKLY.etf.musd>=0?"UP":"DN",txt:etfTxt(),sub:WEEKLY.etf.periodo,d:"<b>Quién está comprando o vendiendo vía ETF.</b> "+WEEKLY.etf.nota};
-  document.getElementById("key").innerHTML=card(by("mvrv"))+card(by("w200"))+card(by("fg"))+fcard(etf);
-  document.getElementById("val").innerHTML=M.map(m=>card(m)).join("");
-  const F=flows();document.getElementById("flo").innerHTML=F.map(fcard).join("");
-  document.getElementById("fullsub").textContent=`${M.length} métricas de valoración y ${F.length} señales de flujos y macro, con su fuente y fecha.`;
-
-  const T=[["Recuperar el coste medio de la red",D.rp,1],["Recuperar el coste de los compradores recientes",OC.sth,1],["Cierre semanal sobre la media de 200 semanas",D.wma200,1],["Recuperar la media de 200 días",D.dma200,1],["Riesgo: perder el balanced price",OC.balanced,-1]];
-  document.getElementById("trig").innerHTML=T.map(([l,v,dir])=>{const hit=dir>0?p>v:p<v,dist=(v/p-1)*100;
-   return`<div class="t" style="${dir<0?"border-color:rgba(255,79,110,.35)":""}"><small>${l}</small><b style="color:${dir>0?"var(--up)":"var(--b)"}">${dir>0?">":"<"} ${k(v)}</b>
-   <div class="st" style="color:${hit?(dir>0?"var(--dv)":"var(--b)"):"var(--mut)"}">${hit?(dir>0?"✓ Cumplido":"⚠ Activado"):`Pendiente · ${dist>0?"+":""}${f(dist,1)}%`}</div></div>`}).join("");
-  draw();
+ renderStatus();
+ const p=D.price,liveP=SRC.binance?.st=="ok"||SRC.coinbase?.st=="ok";
+ if(Object.keys(SRC).length)setLive(liveP?"ok":"ko",liveP?"En vivo · "+new Date().toLocaleString("es-ES",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})+(D.cmDate?" · on-chain a "+D.cmDate.split("-").reverse().join("/"):""):"Sin conexión · datos a "+WEEKLY.fecha);
+ document.getElementById("price").textContent=$(p);
+ const dd=(p/D.ath-1)*100;
+ document.getElementById("chg").innerHTML=(num(D.chg24)?`<span style="color:${D.chg24>=0?"var(--dv)":"var(--b)"}">${D.chg24>=0?"▲":"▼"} ${f(Math.abs(D.chg24))}% en 24h</span> · `:"")+`<span style="color:var(--b)">${f(dd,1)}% desde máximos</span>`;
+ document.getElementById("k_rp").textContent=k(D.rp);document.getElementById("k_w").textContent=k(D.wma200);document.getElementById("k_ath").textContent=k(D.ath);
+ const gap=(p/D.rp-1)*100,al=document.getElementById("alert");
+ al.style.display=gap<10?"block":"none";
+ al.innerHTML=gap<0?`<b>⚠ El precio está un ${f(-gap,1)}% por debajo del coste medio de la red (${k(D.rp)}).</b> El inversor medio está en pérdidas. En ciclos anteriores esto ocurrió en las fases finales de los mercados bajistas, y el precio llegó a caer entre un 22% y un 45% por debajo de ese nivel antes de girar.`
+ :`<b>⚠ El precio está solo un ${f(gap,1)}% por encima del coste medio de la red (${k(D.rp)}).</b> Perderlo pondría al inversor medio en pérdidas.`;
+ // termómetro
+ const T=thermo(),sc=Math.round(T.sc),z=zi(sc);
+ document.getElementById("score").textContent=sc;document.getElementById("score").style.color=`var(${ZC[z]})`;
+ document.getElementById("zone").innerHTML=`<span style="color:var(${ZC[z]})">${ZL[z].charAt(0)+ZL[z].slice(1).toLowerCase()}</span>`;
+ document.getElementById("pin").style.left=Math.min(97,Math.max(3,sc))+"%";
+ if(T.pil){document.getElementById("pils").innerHTML=PN.map(([id,n,s])=>{const v=T.pil[id];return`<div class="pil"><div>${n}<small>${s}</small></div><div class="pbar"><i style="width:${num(v)?Math.max(3,v):0}%;background:${num(v)?scol(v):"transparent"}"></i></div><b>${num(v)?Math.round(v):"—"}</b></div>`}).join("");
+ const vals=Object.values(T.pil).filter(num),ch=vals.filter(v=>v<40).length,ex=vals.filter(v=>v>60).length;
+ document.getElementById("tnote").innerHTML=`<b>${vals.length} pilares</b> con el mismo peso, cada uno en percentil frente a los últimos 4 años: <b>${ch}</b> en zona barata, <b>${vals.length-ch-ex}</b> neutrales y <b>${ex}</b> en zona cara. <a href="#lab" data-go="lab" style="color:#ffd29a">¿Funciona? Ver backtest →</a>`}
+ else{document.getElementById("pils").innerHTML="";document.getElementById("tnote").innerHTML="Método simple con umbrales fijos: el histórico de Coin Metrics no está disponible ahora mismo. Pulsa ⟳ Actualizar."}
+ document.getElementById("rdate").textContent="· "+WEEKLY.fecha;
+ document.getElementById("rtext").textContent=WEEKLY.lectura;
+ document.getElementById("rwatch").innerHTML=WEEKLY.vigilar.map(x=>`<li>${x}</li>`).join("");
+ const M=metrics(),by=id=>M.find(m=>m.id==id);
+ const etf={n:"Flujos ETF",c:"Dinero institucional",s:"weekly",z:WEEKLY.etf.musd>=0?"UP":"DN",txt:etfTxt(),sub:WEEKLY.etf.periodo,d:"<b>Quién está comprando o vendiendo vía ETF.</b> "+WEEKLY.etf.nota};
+ document.getElementById("key").innerHTML=card(by("mvrv"))+card(by("w200"))+card(by("fg"))+fcard(etf);
+ grid("g-onc",M.filter(m=>m.g=="onc"),card);grid("g-cyc",M.filter(m=>m.g=="cyc"),card);grid("g-hold",M.filter(m=>m.g=="hold"),card);
+ const F=flowCards();grid("g-cash",F.C,fcard);grid("g-der",F.R,fcard);grid("g-mac",F.M,fcard,"Sin señales macro esta semana.");
+ document.getElementById("g-sen").innerHTML=senCards().join("");
+ grid("g-net",netCards(),fcard,"Sin conexión con mempool.space.");
+ const TR=[["Recuperar el coste medio de la red",D.rp,1],["Recuperar el coste de los compradores recientes",OC.sth,1],["Cierre semanal sobre la media de 200 semanas",D.wma200,1],["Recuperar la media de 200 días",D.dma200,1],["Riesgo: perder el balanced price",OC.balanced,-1]];
+ document.getElementById("trig").innerHTML=TR.map(([l,v,dir])=>{const hit=dir>0?p>v:p<v,dist=(v/p-1)*100;
+ return`<div class="t" style="${dir<0?"border-color:rgba(255,79,110,.35)":""}"><small>${l}</small><b style="color:${dir>0?"var(--up)":"var(--b)"}">${dir>0?">":"<"} ${k(v)}</b>
+ <div class="st" style="color:${hit?(dir>0?"var(--dv)":"var(--b)"):"var(--mut)"}">${hit?(dir>0?"✓ Cumplido":"⚠ Activado"):`Pendiente · ${dist>0?"+":""}${f(dist,1)}%`}</div></div>`}).join("");
+ renderLab();draw();drawLab();
 }
-
-let geo,PTS=[];
-function buildSeries(){const old=P_OLD.map(([s,v])=>[ym(s),v]);
-  if(SERIES){const w=SERIES.map(([t,v])=>{const d=new Date(t);return[d.getUTCFullYear()+(d.getUTCMonth()+(d.getUTCDate()-1)/31)/12,v]});w.push([w.at(-1)[0]+.003,D.price]);return old.concat(w)}
-  return old.concat(P_STATIC_NEW.map(([s,v])=>[ym(s),v]))}
-const fmtT=t=>{const y=Math.floor(t),m=Math.floor((t-y)*12+1e-6);return["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"][Math.min(11,m)]+" "+y};
+/* ---------- backtest ---------- */
+const EV=[["Techo","2013-11-30"],["Suelo","2015-01-14"],["Techo","2017-12-17"],["Suelo","2018-12-15"],["Techo","2021-11-08"],["Suelo","2022-11-21"],["Techo","2025-10-06"]];
+const med=a=>{if(!a.length)return null;const s=[...a].sort((x,y)=>x-y),m=s.length>>1;return s.length%2?s[m]:(s[m-1]+s[m])/2};
+function rank(a){const o=a.map((v,i)=>[v,i]).sort((x,y)=>x[0]-y[0]),r=new Array(a.length);for(let i=0;i<o.length;){let j=i;while(j+1<o.length&&o[j+1][0]===o[i][0])j++;for(let q=i;q<=j;q++)r[o[q][1]]=(i+j)/2;i=j+1}return r}
+function spearman(x,y){const a=rank(x),b=rank(y),ma=avg(a),mb=avg(b);let s=0,sa=0,sb=0;for(let i=0;i<a.length;i++){s+=(a[i]-ma)*(b[i]-mb);sa+=(a[i]-ma)**2;sb+=(b[i]-mb)**2}return s/Math.sqrt(sa*sb)}
+const idxOf=d=>{let lo=0,hi=H.n-1;while(lo<hi){const m=(lo+hi)>>1;if(H.t[m]<d)lo=m+1;else hi=m}return lo};
+function backtest(){const n=H.nCM,out={};
+ for(const key of["v1","v2"]){const B=[0,1,2,3,4].map(()=>({r6:[],r1:[]})),xs=[],ys=[];let N=0;
+ for(let i=0;i+365<n;i++){if(!num(H.v1[i])||!num(H.v2[i]))continue;const s=H[key][i],b=B[zi(s)];
+ const r1=H.p[i+365]/H.p[i]-1;b.r1.push(r1);b.r6.push(H.p[i+182]/H.p[i]-1);N++;if(i%7==0){xs.push(s);ys.push(Math.log(1+r1))}}
+ out[key]={B,N,rho:spearman(xs,ys),from:H.t[H.v1.findIndex((v,i)=>num(v)&&num(H.v2[i]))]}}
+ return out}
+let BT=null;
+function renderLab(){const now=document.getElementById("lab-now");
+ if(!H){now.innerHTML=`<p class="md">El backtest necesita el histórico de Coin Metrics y no está disponible ahora mismo. Pulsa ⟳ Actualizar.</p>`;["lab-sum","lab-ev","bt-v1","bt-v2"].forEach(id=>document.getElementById(id).innerHTML="");return}
+ const L=H.n-1;
+ now.innerHTML=`<div class="cmp"><div>Método nuevo<b style="color:${scol(H.v2[L])}">${Math.round(H.v2[L])}</b>${ZL[zi(H.v2[L])]}</div><div>Método anterior<b style="color:${scol(H.v1[L])}">${num(H.v1[L])?Math.round(H.v1[L]):"—"}</b>${num(H.v1[L])?ZL[zi(H.v1[L])]:""}</div></div>
+ <div class="pils">${PN.map(([id,n,s])=>{const v=H.P[id][L];return`<div class="pil"><div>${n}<small>${s}</small></div><div class="pbar"><i style="width:${num(v)?Math.max(3,v):0}%;background:${num(v)?scol(v):"transparent"}"></i></div><b>${num(v)?Math.round(v):"—"}</b></div>`}).join("")}</div>`;
+ BT=backtest();
+ const rows=EV.map(([ty,d])=>{const i=idxOf(d);if(i>=H.n-1&&H.t[i]<d)return null;const a=Math.max(0,i-60),b=Math.min(H.n-1,i+60),ext=key=>{const w=H[key].slice(a,b+1).filter(num);return w.length?(ty=="Techo"?Math.max(...w):Math.min(...w)):null};
+ return{ty,d:H.t[i],p:H.p[i],v1:H.v1[i],v2:H.v2[i],e1:ext("v1"),e2:ext("v2")}}).filter(Boolean);
+ document.getElementById("lab-ev").innerHTML=`<tr><th>Evento</th><th>Fecha</th><th class="n">Precio</th><th class="n">Anterior · ese día</th><th class="n">Nuevo · ese día</th><th class="n">Anterior · ±60 días</th><th class="n">Nuevo · ±60 días</th></tr>`+
+ rows.map(r=>`<tr><td>${r.ty=="Techo"?"🔺 Techo":"🔻 Suelo"}</td><td>${fmtD(r.d)}</td><td class="n">${$(r.p)}</td><td class="n">${pill(r.v1)}</td><td class="n">${pill(r.v2)}</td><td class="n">${pill(r.e1)}</td><td class="n">${pill(r.e2)}</td></tr>`).join("")+
+ `<tr><td colspan="7" class="md" style="white-space:normal">«±60 días» = el valor más alto alrededor de un techo o el más bajo alrededor de un suelo. Fechas de cierre diario aproximadas.</td></tr>`;
+ const tops=rows.filter(r=>r.ty=="Techo"),bots=rows.filter(r=>r.ty=="Suelo"),m=(a,k2)=>Math.round(avg(a.map(r=>r[k2])));
+ const t25=rows.find(r=>r.d.startsWith("2025-10")),B2=BT.v2.B,mb=x=>med(x.r1);
+ const lo2=B2.slice(0,1).flatMap(b=>b.r1),hi2=B2.slice(4).flatMap(b=>b.r1);
+ document.getElementById("lab-sum").innerHTML=`<p>En los <b>${tops.length} techos</b>, el método nuevo marcaba de media <b>${m(tops,"e2")}</b> en su punto más alto (anterior: <b>${m(tops,"e1")}</b>). En los <b>${bots.length} suelos</b>, el nuevo bajó a <b>${m(bots,"e2")}</b> de media (anterior: <b>${m(bots,"e1")}</b>).</p>`+
+ (t25&&num(t25.v1)&&num(t25.v2)?`<p>En el techo de octubre de 2025, el método anterior marcaba <b>${Math.round(t25.v1)} (${ZL[zi(t25.v1)].toLowerCase()})</b> y el nuevo <b>${Math.round(t25.v2)} (${ZL[zi(t25.v2)].toLowerCase()})</b>.${t25.e1<60&&t25.e2>=60?" Con umbrales fijos, el último ciclo nunca llegó a parecer caro; en percentiles, sí.":t25.e2<60?" Ninguno de los dos llegó a zona cara: el último techo fue el más débil en métricas on-chain.":""}</p>`:"")+
+ `<p>Correlación de rango (Spearman) entre el termómetro y la rentabilidad del año siguiente, con una muestra por semana: <b>nuevo ρ = ${f(BT.v2.rho,2)}</b>, <b>anterior ρ = ${f(BT.v1.rho,2)}</b>. Cuanto más negativa, mejor: un termómetro alto debería ir seguido de peores rentabilidades.</p>`+
+ (lo2.length&&hi2.length?`<p>Con el método nuevo, comprar en zona «muy barato» dio una rentabilidad mediana a 1 año de <b>${sgn(med(lo2)*100,0)}%</b>, frente a <b>${sgn(med(hi2)*100,0)}%</b> en zona «burbuja».</p>`:"")+
+ `<p class="md">Muestra: ${ent(BT.v2.N)} días desde ${fmtD(BT.v2.from)} hasta hace un año, los mismos días para los dos métodos.</p>`;
+ const tb=R=>`<tr><th>Zona</th><th class="n">% días</th><th class="n">Mediana 6 m</th><th class="n">Mediana 1 año</th><th class="n">% positivo 1 año</th></tr>`+R.B.map((b,i)=>`<tr><td><span class="pill" style="background:${ZH[i]}">${i*20}–${i*20+20}</span> ${ZL[i].charAt(0)+ZL[i].slice(1).toLowerCase()}</td><td class="n">${f(b.r1.length/R.N*100,0)}%</td><td class="n">${b.r6.length?sgn(med(b.r6)*100,0)+"%":"—"}</td><td class="n">${b.r1.length?sgn(med(b.r1)*100,0)+"%":"—"}</td><td class="n">${b.r1.length?f(b.r1.filter(x=>x>0).length/b.r1.length*100,0)+"%":"—"}</td></tr>`).join("");
+ document.getElementById("bt-v2").innerHTML=tb(BT.v2);document.getElementById("bt-v1").innerHTML=tb(BT.v1);
+}
+/* ---------- gráficos ---------- */
+const dToY=s=>{const[y,m,d]=s.split("-").map(Number);return y+(m-1)/12+(d-1)/365};
+const fmtT=t=>{const y=Math.floor(t),m=Math.floor((t-y)*12+1e-6);return MES[Math.min(11,m)]+" "+y};
+function mainSeries(){
+ if(H)return H.t.map((d,i)=>[dToY(d),H.p[i],H.v2[i],d]);
+ const old=P_OLD.map(([s,v])=>[ym(s),v,null,null]);
+ if(SERIES){const w=SERIES.map(([t,v])=>{const d=new Date(t);return[d.getUTCFullYear()+(d.getUTCMonth()+(d.getUTCDate()-1)/31)/12,v,null,null]});w.push([w.at(-1)[0]+.003,D.price,null,null]);return old.concat(w)}
+ return old.concat(P_STATIC_NEW.map(([s,v])=>[ym(s),v,null,null]))}
+function setupCanvas(c){const d=devicePixelRatio||1,w=c.clientWidth,h=c.clientHeight;if(!w)return null;c.width=w*d;c.height=h*d;const x=c.getContext("2d");x.scale(d,d);x.font="11px Inter";return{x,w,h}}
+function logTicks(lo,up){const o=[],span=up-lo,ms=span<1.2?[1,1.5,2,3,5,7]:span<2.5?[1,2,5]:[1];for(let e=Math.floor(lo);e<=Math.ceil(up);e++)ms.forEach(m=>{const v=m*10**e,l=Math.log10(v);if(l>=lo&&l<=up)o.push(v)});return o}
+const fmtAx=v=>v>=1000?"$"+(+(v/1000).toPrecision(3))+"k":"$"+(+v.toPrecision(2));
+function xLabels(x,X,t0,t1,h,mob){x.fillStyle="#6f7b99";x.textAlign="center";const span=t1-t0;
+ if(span<=1.6){for(let m=Math.ceil(t0*12);m/12<t1;m+=mob?3:2)x.fillText(fmtT(m/12+.001),X(m/12),h-9)}
+ else{const step=Math.max(1,Math.ceil(span/(mob?6:14)));for(let y=Math.ceil(t0);y<t1;y+=step)x.fillText(mob?"'"+String(y).slice(2):y,X(y),h-9)}}
+function colorLine(x,pts,sc,lw){x.lineWidth=lw;x.lineJoin="round";let cur=null;x.beginPath();
+ for(let i=0;i<pts.length;i++){const c=num(sc[i])?scol(Math.round(sc[i]/3)*3):"#f7931a";
+ if(i==0){x.moveTo(...pts[0]);cur=c;continue}
+ if(c!==cur){x.lineTo(...pts[i]);x.strokeStyle=cur;x.stroke();x.beginPath();x.moveTo(...pts[i]);cur=c}else x.lineTo(...pts[i])}
+ x.strokeStyle=cur;x.stroke();x.lineWidth=1}
+let geo=null,PTS=[];
 function draw(hi){
-  PTS=buildSeries();const mob=innerWidth<640;
-  const L=[[D.ath,"Máximo histórico","#ff4f6e"],[D.wma200,"Media 200 sem.","#4fb3ff"],[OC.sth,"Coste corto plazo","#ff9a52"],[D.rp,"Coste medio red","#7be08f"],[OC.lth,"Coste largo plazo","#10d39a"],[OC.balanced,"Balanced price","#b48cff"]];
-  document.getElementById("leg").innerHTML=`<span><i style="border-top:2px solid #f7931a"></i>Precio ${SERIES?"semanal":"mensual"}</span>`+L.map(l=>`<span><i style="border-color:${l[2]}"></i>${l[1]} · ${k(l[0])}</span>`).join("");
-  const c=document.getElementById("ch"),d=devicePixelRatio||1,w=c.clientWidth,h=c.clientHeight;c.width=w*d;c.height=h*d;const x=c.getContext("2d");x.scale(d,d);
-  const pl=mob?40:58,pr=mob?8:112,pt=20,pb=30,W=w-pl-pr,H=h-pt-pb,lo=1,up=Math.log10(250000),t0=2013,t1=Math.max(2027.1,PTS.at(-1)[0]+.3);
-  const X=v=>pl+(v-t0)/(t1-t0)*W,Y=p=>pt+(1-(Math.log10(p)-lo)/(up-lo))*H;geo={X,Y};
-  x.font="11px Inter";
-  [10,100,1000,10000,100000].forEach(p=>{x.strokeStyle="rgba(255,255,255,.06)";x.beginPath();x.moveTo(pl,Y(p));x.lineTo(pl+W,Y(p));x.stroke();x.fillStyle="#6f7b99";x.textAlign="right";x.fillText("$"+(p>=1000?p/1000+"k":p),pl-8,Y(p)+4)});
-  x.textAlign="center";for(let y=2013;y<Math.floor(t1);y+=(mob?2:1)){x.fillStyle="#6f7b99";x.fillText(mob?"'"+String(y).slice(2):y,X(y+.5),h-9)}
-  [2016.53,2020.37,2024.3,2028.3].filter(v=>v<t1).forEach(v=>{x.strokeStyle="rgba(255,255,255,.12)";x.setLineDash([2,5]);x.beginPath();x.moveTo(X(v),pt+14);x.lineTo(X(v),pt+H);x.stroke();x.setLineDash([]);x.fillStyle="#8a96b4";x.fillText("halving",X(v),pt+8)});
-  const pts=PTS.map(p=>[X(p[0]),Y(p[1])]);
-  const g=x.createLinearGradient(0,pt,0,pt+H);g.addColorStop(0,"rgba(247,147,26,.35)");g.addColorStop(1,"rgba(247,147,26,0)");
-  x.beginPath();pts.forEach((p,i)=>i?x.lineTo(...p):x.moveTo(...p));x.lineTo(pts.at(-1)[0],pt+H);x.lineTo(pts[0][0],pt+H);x.fillStyle=g;x.fill();
-  x.beginPath();pts.forEach((p,i)=>i?x.lineTo(...p):x.moveTo(...p));x.strokeStyle="#f7931a";x.lineWidth=2;x.lineJoin="round";x.shadowColor="rgba(247,147,26,.6)";x.shadowBlur=10;x.stroke();x.shadowBlur=0;x.lineWidth=1;
-  if(!mob){const lab=L.map(l=>({p:l[0],t:l[1],c:l[2],y:Y(l[0])})).sort((a,b)=>a.y-b.y);
-  for(let i=1;i<lab.length;i++)if(lab[i].y-lab[i-1].y<24)lab[i].y=lab[i-1].y+24;
-  lab.forEach(l=>{x.strokeStyle=l.c;x.setLineDash([5,5]);x.globalAlpha=.85;x.beginPath();x.moveTo(X(t1-3.4),Y(l.p));x.lineTo(pl+W,Y(l.p));x.stroke();x.setLineDash([]);x.globalAlpha=1;
-   x.beginPath();x.moveTo(pl+W,Y(l.p));x.lineTo(pl+W+8,l.y);x.stroke();x.fillStyle=l.c;x.textAlign="left";x.font="600 11px Inter";x.fillText(k(l.p),pl+W+12,l.y+1);
-   x.font="10px Inter";x.fillStyle="#8a96b4";x.fillText(l.t,pl+W+12,l.y+13)})}
-  const[lx,ly]=pts.at(-1);x.fillStyle="rgba(255,255,255,.18)";x.beginPath();x.arc(lx,ly,9,0,7);x.fill();x.fillStyle="#fff";x.beginPath();x.arc(lx,ly,4.5,0,7);x.fill();
-  x.font="700 12px Inter";const tx="Hoy "+k(D.price),tw=x.measureText(tx).width+16,bx=lx-tw-14,by=ly+18;
-  x.fillStyle="#0e1427";x.strokeStyle="rgba(255,255,255,.2)";x.beginPath();x.roundRect(bx,by,tw,24,7);x.fill();x.stroke();x.fillStyle="#fff";x.textAlign="left";x.fillText(tx,bx+8,by+16);
-  if(hi!=null){const[hx,hy]=pts[hi];x.strokeStyle="rgba(255,255,255,.3)";x.beginPath();x.moveTo(hx,pt);x.lineTo(hx,pt+H);x.stroke();x.fillStyle="#f7931a";x.beginPath();x.arc(hx,hy,5,0,7);x.fill()}
-  geo.pts=pts}
-addEventListener("resize",()=>draw());
-const cv=document.getElementById("ch"),tip=document.getElementById("tip");
-cv.addEventListener("mousemove",e=>{if(!geo)return;const r=cv.getBoundingClientRect(),mx=e.clientX-r.left;let bi=0,bd=1e9;geo.pts.forEach((p,i)=>{const dd=Math.abs(p[0]-mx);if(dd<bd){bd=dd;bi=i}});
-  draw(bi);const[p0,p1]=geo.pts[bi];tip.innerHTML=`<b>${fmtT(PTS[bi][0])}</b><br>$${Math.round(PTS[bi][1]).toLocaleString("es-ES")}`;tip.style.opacity=1;
-  tip.style.left=Math.min(p0+14,r.width-120)+"px";tip.style.top=Math.max(p1-50,0)+"px"});
-cv.addEventListener("mouseleave",()=>{tip.style.opacity=0;draw()});
-render();loadAll();
+ const c=document.getElementById("ch"),S=setupCanvas(c);if(!S)return;const{x,w,h}=S,mob=innerWidth<640;
+ const all=mainSeries(),tl=all.at(-1)[0],t1=tl+(RANGE?RANGE*.04:.35),t0=RANGE?tl-RANGE:Math.max(all[0][0],2010.5);
+ PTS=all.filter(p=>p[0]>=t0);
+ const L=[[D.ath,"Máximo histórico","#ff4f6e"],[D.wma200,"Media 200 sem.","#4fb3ff"],[OC.sth,"Coste corto plazo","#ff9a52"],[D.rp,"Coste medio red","#7be08f"],[OC.lth,"Coste largo plazo","#10d39a"],[OC.balanced,"Balanced price","#b48cff"]].filter(l=>num(l[0]));
+ document.getElementById("leg").innerHTML=(H?`<span><b class="grad"></b>Color = termómetro (0 → 100)</span>`:`<span><i style="border-top:2px solid #f7931a"></i>Precio ${SERIES?"semanal":"mensual"}</span>`)+L.map(l=>`<span><i style="border-color:${l[2]}"></i>${l[1]} · ${k(l[0])}</span>`).join("")+
+ `<span class="rgs">${[[0,"Todo"],[4,"4 años"],[1,"1 año"]].map(([r,t])=>`<button type="button" class="rg" data-r="${r}" aria-pressed="${RANGE==r}">${t}</button>`).join("")}</span>`;
+ const pl=mob?42:58,pr=mob?8:112,pt=20,pb=30,W=w-pl-pr,Hh=h-pt-pb;
+ const vs=PTS.map(p=>p[1]).concat(L.map(l=>l[0])),lo=Math.log10(Math.min(...PTS.map(p=>p[1]))*.75),up=Math.log10(Math.max(...vs)*1.25);
+ const X=v=>pl+(v-t0)/(t1-t0)*W,Y=p=>pt+(1-(Math.log10(p)-lo)/(up-lo))*Hh;
+ logTicks(lo,up).forEach(p=>{x.strokeStyle="rgba(255,255,255,.06)";x.beginPath();x.moveTo(pl,Y(p));x.lineTo(pl+W,Y(p));x.stroke();x.fillStyle="#6f7b99";x.textAlign="right";x.fillText(fmtAx(p),pl-8,Y(p)+4)});
+ xLabels(x,X,t0,t1,h,mob);
+ [2012.91,2016.52,2020.36,2024.3,2028.29].filter(v=>v>t0&&v<t1).forEach(v=>{x.strokeStyle="rgba(255,255,255,.12)";x.setLineDash([2,5]);x.beginPath();x.moveTo(X(v),pt+14);x.lineTo(X(v),pt+Hh);x.stroke();x.setLineDash([]);x.fillStyle="#8a96b4";x.textAlign="center";x.fillText("halving",X(v),pt+8)});
+ const pts=PTS.map(p=>[X(p[0]),Y(p[1])]);
+ const g=x.createLinearGradient(0,pt,0,pt+Hh);g.addColorStop(0,"rgba(247,147,26,.18)");g.addColorStop(1,"rgba(247,147,26,0)");
+ x.beginPath();pts.forEach((p,i)=>i?x.lineTo(...p):x.moveTo(...p));x.lineTo(pts.at(-1)[0],pt+Hh);x.lineTo(pts[0][0],pt+Hh);x.fillStyle=g;x.fill();
+ colorLine(x,pts,PTS.map(p=>p[2]),2);
+ if(!mob){const lab=L.map(l=>({p:l[0],t:l[1],c:l[2],y:Y(l[0])})).sort((a,b)=>a.y-b.y);
+ for(let i=1;i<lab.length;i++)if(lab[i].y-lab[i-1].y<24)lab[i].y=lab[i-1].y+24;
+ lab.forEach(l=>{x.strokeStyle=l.c;x.setLineDash([5,5]);x.globalAlpha=.85;x.beginPath();x.moveTo(X(t1-(t1-t0)*.22),Y(l.p));x.lineTo(pl+W,Y(l.p));x.stroke();x.setLineDash([]);x.globalAlpha=1;
+ x.beginPath();x.moveTo(pl+W,Y(l.p));x.lineTo(pl+W+8,l.y);x.stroke();x.fillStyle=l.c;x.textAlign="left";x.font="600 11px Inter";x.fillText(k(l.p),pl+W+12,l.y+1);
+ x.font="10px Inter";x.fillStyle="#8a96b4";x.fillText(l.t,pl+W+12,l.y+13)})}
+ const[lx,ly]=pts.at(-1);x.fillStyle="rgba(255,255,255,.18)";x.beginPath();x.arc(lx,ly,9,0,7);x.fill();x.fillStyle="#fff";x.beginPath();x.arc(lx,ly,4.5,0,7);x.fill();
+ x.font="700 12px Inter";const tx="Hoy "+k(D.price),tw=x.measureText(tx).width+16,bx=Math.max(pl,lx-tw-14),by=Math.min(ly+18,pt+Hh-26);
+ x.fillStyle="#0e1427";x.strokeStyle="rgba(255,255,255,.2)";x.beginPath();x.roundRect(bx,by,tw,24,7);x.fill();x.stroke();x.fillStyle="#fff";x.textAlign="left";x.fillText(tx,bx+8,by+16);
+ if(hi!=null&&pts[hi]){const[hx,hy]=pts[hi];x.strokeStyle="rgba(255,255,255,.3)";x.beginPath();x.moveTo(hx,pt);x.lineTo(hx,pt+Hh);x.stroke();x.fillStyle="#fff";x.beginPath();x.arc(hx,hy,5,0,7);x.fill()}
+ geo={pts}}
+function nearest(pts,mx){let lo=0,hi=pts.length-1;while(hi-lo>1){const m=(lo+hi)>>1;if(pts[m][0]<mx)lo=m;else hi=m}return Math.abs(pts[lo][0]-mx)<Math.abs(pts[hi][0]-mx)?lo:hi}
+function hover(cv,tip,getPts,redraw,html){
+ const mv=e=>{const pts=getPts();if(!pts||!pts.length)return;const r=cv.getBoundingClientRect(),mx=e.clientX-r.left,i=nearest(pts,mx);redraw(i);
+ const[p0,p1]=pts[i];tip.innerHTML=html(i);tip.style.opacity=1;tip.style.left=Math.min(Math.max(0,p0+14),r.width-170)+"px";tip.style.top=Math.max(p1-60,0)+"px"};
+ cv.addEventListener("mousemove",mv);cv.addEventListener("touchmove",e=>{if(e.touches[0])mv(e.touches[0])},{passive:true});
+ cv.addEventListener("mouseleave",()=>{tip.style.opacity=0;redraw()})}
+/* gráfico del laboratorio */
+let geo2=null;
+function drawLab(hi){const c=document.getElementById("ch2");if(!H){geo2=null;return}const S=setupCanvas(c);if(!S)return;const{x,w,h}=S,mob=innerWidth<640;
+ const i0=H.v2.findIndex(num),t0=dToY(H.t[i0]),t1=dToY(H.t[H.n-1])+.2,pl=mob?40:52,pr=12,W=w-pl-pr;
+ const aT=14,aB=h*.5,bT=h*.56,bB=h-28,X=v=>pl+(v-t0)/(t1-t0)*W;
+ const ps=H.p.slice(i0),lo=Math.log10(Math.min(...ps)*.8),up=Math.log10(Math.max(...ps)*1.2),Yp=p=>aT+(1-(Math.log10(p)-lo)/(up-lo))*(aB-aT),Ys=s=>bT+(1-s/100)*(bB-bT);
+ logTicks(lo,up).filter((v,i,a)=>a.length<7||String(v)[0]=="1").forEach(p=>{x.strokeStyle="rgba(255,255,255,.06)";x.beginPath();x.moveTo(pl,Yp(p));x.lineTo(pl+W,Yp(p));x.stroke();x.fillStyle="#6f7b99";x.textAlign="right";x.fillText(fmtAx(p),pl-6,Yp(p)+4)});
+ ZH.forEach((c2,i)=>{x.fillStyle=c2;x.globalAlpha=.07;x.fillRect(pl,Ys(i*20+20),W,Ys(i*20)-Ys(i*20+20));x.globalAlpha=1});
+ [0,20,40,60,80,100].forEach(s=>{x.fillStyle="#6f7b99";x.textAlign="right";x.fillText(s,pl-6,Ys(s)+4)});
+ xLabels(x,X,t0,t1,h,mob);
+ EV.forEach(([ty,d])=>{const t=dToY(d);if(t<t0||t>t1)return;x.strokeStyle=ty=="Techo"?"rgba(255,79,110,.45)":"rgba(16,211,154,.45)";x.setLineDash([3,4]);x.beginPath();x.moveTo(X(t),aT);x.lineTo(X(t),bB);x.stroke();x.setLineDash([]);x.fillStyle=ty=="Techo"?"#ff4f6e":"#10d39a";x.textAlign="center";x.fillText(ty=="Techo"?"▼":"▲",X(t),aT-2)});
+ const idx=[];for(let i=i0;i<H.n;i++)idx.push(i);
+ const pp=idx.map(i=>[X(dToY(H.t[i])),Yp(H.p[i])]);colorLine(x,pp,idx.map(i=>H.v2[i]),1.6);
+ x.beginPath();let on=false;idx.forEach(i=>{if(!num(H.v1[i])){on=false;return}const P=[X(dToY(H.t[i])),Ys(H.v1[i])];on?x.lineTo(...P):x.moveTo(...P);on=true});x.strokeStyle="rgba(200,208,230,.45)";x.lineWidth=1.2;x.stroke();
+ const sp=idx.map(i=>[X(dToY(H.t[i])),Ys(H.v2[i]??50)]);colorLine(x,sp,idx.map(i=>H.v2[i]),1.8);
+ x.fillStyle="#8a96b4";x.textAlign="left";x.font="600 11px Inter";x.fillText("Precio (log)",pl+6,aT+12);x.fillText("Termómetro: nuevo (color) · anterior (gris)",pl+6,bT+12);
+ if(hi!=null&&pp[hi]){x.strokeStyle="rgba(255,255,255,.35)";x.beginPath();x.moveTo(pp[hi][0],aT);x.lineTo(pp[hi][0],bB);x.stroke()}
+ geo2={pts:pp,idx}}
+/* ---------- pestañas e inicio ---------- */
+const TABS=[...document.querySelectorAll(".tab")];
+function showTab(id,push){if(!document.getElementById("p-"+id))id="res";TABS.forEach(b=>b.setAttribute("aria-selected",String(b.dataset.t==id)));
+ document.querySelectorAll(".pane").forEach(p=>p.classList.toggle("on",p.id=="p-"+id));if(push)history.replaceState(null,"","#"+id);
+ if(id=="res")draw();if(id=="lab")drawLab()}
+TABS.forEach(b=>b.addEventListener("click",()=>showTab(b.dataset.t,1)));
+document.addEventListener("click",e=>{const g=e.target.closest("[data-go]");if(g){e.preventDefault();showTab(g.dataset.go,1);scrollTo({top:0,behavior:"smooth"})}
+ const r=e.target.closest(".rg");if(r){RANGE=+r.dataset.r;draw()}});
+document.getElementById("refresh").addEventListener("click",loadAll);
+addEventListener("resize",()=>{draw();drawLab()});
+hover(document.getElementById("ch"),document.getElementById("tip"),()=>geo&&geo.pts,i=>draw(i),i=>{const p=PTS[i];return`<b>${p[3]?fmtD(p[3]):fmtT(p[0])}</b><br>${$(p[1])}${num(p[2])?`<br>Termómetro: <b style="color:${scol(p[2])}">${Math.round(p[2])}</b>`:""}`});
+hover(document.getElementById("ch2"),document.getElementById("tip2"),()=>geo2&&geo2.pts,i=>drawLab(i),j=>{const i=geo2.idx[j];return`<b>${fmtD(H.t[i])}</b> · ${$(H.p[i])}<br>Nuevo: <b style="color:${scol(H.v2[i]??50)}">${num(H.v2[i])?Math.round(H.v2[i]):"—"}</b> · Anterior: ${num(H.v1[i])?Math.round(H.v1[i]):"—"}`});
+render();showTab((location.hash||"#res").slice(1));loadAll();
 </script></body></html>
