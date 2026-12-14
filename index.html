@@ -326,23 +326,25 @@ const DONAR={
            Off-chain = Flujos·Dinero institucional · On-chain = Sentimiento
  ===================================================================== */
 const WEEKLY={
- fecha:"7 dic 2026",
- lectura:"Bitcoin cotiza por debajo del coste medio de la red: el inversor medio está en pérdidas por primera vez desde 2023. El sentimiento está en miedo extremo y los ETF siguen con salidas netas. Históricamente, estas zonas han coincidido con las fases finales de los mercados bajistas, pero pueden durar meses y el precio puede caer más antes de girar.",
- vigilar:["Reunión de la Fed del 9 de diciembre y dato de IPC del 10 de diciembre.","Si el precio recupera el coste medio de la red (zona de $52k).","Si se pierde el balanced price (~$38k), el último gran soporte on-chain.","Si los flujos de los ETF vuelven a ser positivos."],
- etf:{musd:-1376,periodo:"1–4 dic",nota:"Salidas netas de los ETF de bitcoin al contado de EE. UU."},
- onchain:{sth:65171,lth:48000,balanced:38000,supplyProfit:42,plRatio:.73},
+ fecha:"14 dic 2026",
+ lectura:"Bitcoin cotiza por debajo del coste medio de la red (~$51k): el inversor medio sigue en pérdidas y el MVRV está en 0,93. Tras el pánico de principios de mes, con mínimos cerca de $41k, el precio se ha estabilizado y los ETF han vuelto a tener una semana de entradas después de seis de salidas. Pero la Fed subió tipos y prevé más subidas en 2027, así que el viento macro sigue en contra. Zona históricamente barata, sin señal de giro confirmada.",
+ vigilar:["BoE y BCE el jueves 17 y Banco de Japón el viernes 18: el consenso apunta a subidas de tipos.","Si el precio recupera el coste medio de la red (~$51k).","Si se pierde el mínimo del 5 de diciembre (~$41k) y, después, el balanced price (~$38k).","Si los ETF encadenan una segunda semana de entradas."],
+ etf:{musd:571,periodo:"7–11 dic",nota:"Primera semana de entradas tras seis seguidas de salidas (~$7.800M). Casi todo vino de Fidelity (FBTC); diciembre sigue en negativo."},
+ onchain:{sth:61430,lth:48000,balanced:38000,supplyProfit:42,plRatio:.73},
  senales:[
- {n:"Tesorerías corporativas",c:"Off-chain",z:"DN",txt:"Presión vendedora",sub:"4–5 dic",d:"Metaplanet anuncia que podrá vender parte de sus BTC; Strategy, con un coste medio de $75.424, acumula pérdidas latentes."},
- {n:"Ballenas 1k–10k BTC",c:"On-chain",z:"UP",txt:"+121.117 BTC",sub:"30 sep – 21 nov",d:"Acumulación durante la caída de noviembre. Pendiente de dato tras diciembre."},
- {n:"Liquidaciones",c:"Derivados",z:"FL",txt:"Purga en ambos sentidos",sub:"4–6 dic",d:"Fuerte caída intradía seguida de un squeeze de cortos: se ha limpiado apalancamiento."},
- {n:"Fed · 9 dic",c:"Macro",z:"DN",txt:"95,6%",sub:"prob. subida 25 pb",d:"Según CME FedWatch. Tipos más altos compiten con activos sin rendimiento."},
- {n:"Bono EE. UU. 10 años",c:"Macro",z:"DN",txt:"> 5%",sub:"6 dic",d:"Rentabilidades altas restan atractivo a los activos de riesgo."}
+ {n:"Tesorerías corporativas",c:"Off-chain",z:"DN",txt:"Strategy en pérdidas",sub:"coste medio $75.424",d:"Strategy acumula 852.500 BTC con un coste medio de $75.424, muy por encima del precio actual."},
+ {n:"Pánico «cuántico»",c:"On-chain",z:"FL",txt:"Ventas por miedo",sub:"2–5 dic",d:"Avisos sobre IA y cifrado desataron la caída de principios de mes. No se ha demostrado ningún ataque a las firmas de Bitcoin."},
+ {n:"Fallo de Ledger (Taproot)",c:"On-chain",z:"FL",txt:"~1.211 BTC expuestos",sub:"11 dic",d:"Solo afecta a direcciones bc1p que han firmado muchas veces con la app de Bitcoin antigua (anterior a 2.6.0). Es el 0,006% de los BTC y no es un fallo de Bitcoin."},
+ {n:"Liquidaciones",c:"Derivados",z:"FL",txt:"$3.000M liquidados",sub:"3–4 dic · 84% largos",d:"La caída barrió el apalancamiento alcista. Menos apalancamiento reduce el riesgo de nuevas cascadas."},
+ {n:"Fed · 9 dic",c:"Macro",z:"DN",txt:"Sube a 4–4,25%",sub:"12-0 · 2 subidas más en 2027",d:"Segunda subida del año. El mercado da ~80% de probabilidad a otra en enero (CME FedWatch)."},
+ {n:"IPC EE. UU. · noviembre",c:"Macro",z:"FL",txt:"3,7%",sub:"subyacente 2,9%",d:"Bajó un 0,1% en el mes por la gasolina, pero sigue lejos del objetivo del 2%."},
+ {n:"Bono EE. UU. 10 años",c:"Macro",z:"DN",txt:"≈4,9%",sub:"10 dic",d:"Rentabilidades altas restan atractivo a los activos de riesgo."}
  ],
- respaldo:{price:48505,chg24:10.18,ath:126198,dma200:71300,wma200:68323,dma365:null,mvrv:0.896,z:-0.17,nupl:-11.6,rp:52200,fg:4,hashEH:null,funding:null}
+ respaldo:{price:47600,chg24:null,ath:126198,dma200:71300,wma200:68323,dma365:null,mvrv:0.93,z:-0.17,nupl:-7.5,rp:51000,fg:7,hashEH:null,funding:null}
 };
 /* ===================================================================== */
 const P_OLD=[["2013-01",20],["2013-04",139],["2013-07",106],["2013-10",204],["2013-12",754],["2014-03",457],["2014-06",640],["2014-09",386],["2014-12",320],["2015-03",244],["2015-06",263],["2015-09",236],["2015-12",430],["2016-03",416],["2016-06",673],["2016-09",609],["2016-12",964],["2017-03",1071],["2017-06",2480]];
-const P_STATIC_NEW=[["2017-09",4338],["2017-11",10233],["2017-12",13850],["2018-03",6925],["2018-06",6390],["2018-09",6625],["2018-12",3742],["2019-03",4105],["2019-06",10817],["2019-09",8294],["2019-12",7194],["2020-03",6438],["2020-06",9137],["2020-09",10784],["2020-12",28990],["2021-03",58918],["2021-06",35041],["2021-09",43790],["2021-10",61318],["2021-12",46306],["2022-03",45538],["2022-06",19785],["2022-09",19431],["2022-12",16547],["2023-03",28478],["2023-06",30477],["2023-09",26967],["2023-12",42265],["2024-03",71333],["2024-06",62678],["2024-09",63329],["2024-12",93429],["2025-03",82549],["2025-06",107135],["2025-09",114000],["2025-10",109500],["2025-12",88000],["2026-03",74170],["2026-06",62000],["2026-07",58500],["2026-08",77755],["2026-10",79000],["2026-11",59939],["2026-12",48505]];
+const P_STATIC_NEW=[["2017-09",4338],["2017-11",10233],["2017-12",13850],["2018-03",6925],["2018-06",6390],["2018-09",6625],["2018-12",3742],["2019-03",4105],["2019-06",10817],["2019-09",8294],["2019-12",7194],["2020-03",6438],["2020-06",9137],["2020-09",10784],["2020-12",28990],["2021-03",58918],["2021-06",35041],["2021-09",43790],["2021-10",61318],["2021-12",46306],["2022-03",45538],["2022-06",19785],["2022-09",19431],["2022-12",16547],["2023-03",28478],["2023-06",30477],["2023-09",26967],["2023-12",42265],["2024-03",71333],["2024-06",62678],["2024-09",63329],["2024-12",93429],["2025-03",82549],["2025-06",107135],["2025-09",114000],["2025-10",109500],["2025-12",88000],["2026-03",74170],["2026-06",62000],["2026-07",58500],["2026-08",77755],["2026-10",79000],["2026-11",59939],["2026-12",47600]];
 const ym=s=>{const[a,b]=s.split("-").map(Number);return a+(b-1)/12};
 const FALL=WEEKLY.respaldo,OC=WEEKLY.onchain,MOB=()=>innerWidth<=640;
 let D={...FALL},SRC={},SERIES=null,H=null,RANGE=MOB()?4:0;
